@@ -1,0 +1,44 @@
+name: Discover New Sources
+
+on:
+  schedule:
+    - cron: "0 3 * * 1"     # 每周一 11:00（北京）
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Discover
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python discover.py --out candidates.json
+
+      - name: Upload candidates
+        uses: actions/upload-artifact@v4
+        with:
+          name: candidates
+          path: candidates.json
+          retention-days: 30
+
+      - name: Summary
+        run: |
+          python - <<'PY' >> $GITHUB_STEP_SUMMARY
+          import json
+          d = json.load(open("candidates.json", encoding="utf-8"))
+          print(f"### 发现 {len(d['candidates'])} 个候选订阅地址")
+          print("| 星标 | 类型 | 地址 | 来源仓库 |")
+          print("|---|---|---|---|")
+          for c in d["candidates"][:30]:
+              print(f"| {c['stars']} | {c['kind']} | `{c['url'][:80]}` | {', '.join(c['repos'][:2])} |")
+          PY

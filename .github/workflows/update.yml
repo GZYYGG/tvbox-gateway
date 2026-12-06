@@ -1,0 +1,97 @@
+name: Update TVBox Gateway
+
+on:
+  schedule:
+    - cron: "0 19 * * *"      # UTC 19:00 = 北京时间 03:00
+  workflow_dispatch:
+    inputs:
+      skip_site_probe:
+        description: 跳过站点级验活（构建更快，适合调试）
+        type: boolean
+        default: false
+      max_sites:
+        description: 聚合站点上限
+        type: string
+        default: "300"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tvbox-gateway
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install deps
+        run: pip install pyyaml
+
+      - name: Build gateway
+        id: build
+        shell: bash
+        run: |
+          ARGS="--config config/sources.yaml --out dist"
+          if [ "${{ inputs.skip_site_probe }}" = "true" ]; then
+            ARGS="$ARGS --no-site-probe"
+          fi
+          if [ -n "${{ inputs.max_sites }}" ]; then
+            ARGS="$ARGS --max-sites ${{ inputs.max_sites }}"
+          fi
+          python sync.py $ARGS
+          echo "### 构建结果" >> $GITHUB_STEP_SUMMARY
+          python - <<'PY' >> $GITHUB_STEP_SUMMARY
+          import json
+          s = json.load(open("dist/status.json", encoding="utf-8"))
+          print(f"- 源：{s['sources_ok']}/{s['sources_total']} 可用")
+          print(f"- 站点：{s['totals']['sites']}，直播：{s['totals']['lives']}，解析：{s['totals']['parses']}")
+          print(f"- 耗时：{s['elapsed_sec']}s，更新时间：{s['updated_at']}")
+          print("\n| 源 | 状态 | 站点 | 直播 | 延迟 |")
+          print("|---|---|---|---|---|")
+          for x in s["sources"]:
+              h = (x.get("health") or {}).get("status", "-")
+              print(f"| {x['id']} | {h} | {x['sites']} | {x['lives']} | {x['latency_ms']}ms |")
+          PY
+
+      - name: Commit results
+        shell: bash
+        run: |
+          git config user.name "tvbox-gateway-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add dist
+          if git diff --staged --quiet; then
+            echo "产物无变化，跳过提交"
+          else
+            git commit -m "chore(gateway): rebuild $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: tvbox-dist
+          path: dist/
+          retention-days: 7
+
+      - name: Fail if no source survived
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json, sys
+          s = json.load(open("dist/status.json", encoding="utf-8"))
+          if s["totals"]["sites"] == 0 and s["totals"]["lives"] == 0:
+              print("::error::所有源均不可用，产物为空")
+              sys.exit(1)
+          print(f"产物正常：{s['totals']}")
+          PY

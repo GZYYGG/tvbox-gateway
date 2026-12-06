@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# 发现的候选源属于生成物，人工确认后才进 config/sources.yaml
+candidates.json
+
+# 系统杂项
+.DS_Store
+Thumbs.db
+
+# 说明：dist/ 故意不忽略 —— GitHub Pages 从仓库根目录托管 dist 产物，
+#       CI（.github/workflows/update.yml）每日重建后提交到默认分支。
