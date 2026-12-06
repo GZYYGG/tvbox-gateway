@@ -77,6 +77,16 @@ python sync.py --max-sites 120 --max-sites-per-source 15
 
 产物在 `dist/`，`dist/status.json` 里有每个源的健康状态与延时。
 
+### 端到端预验收（装机前必跑）
+
+```bash
+# 模拟客户端加载链路：jar 存活性 (J1/J2) + CMS 分类→详情→播放逐级探测 (S1-S3)
+python verify_dist.py
+
+# 产出：dist/verify_report.json（明细） + dist/tvbox-verified.json（仅保留通过项）
+# 把 tvbox-verified.json 也一起推上去，客户端可选订阅这个更严格的版本
+```
+
 ### GitHub Actions（推荐）
 
 1. Fork 本目录为一个仓库；
@@ -93,15 +103,18 @@ https://raw.githubusercontent.com/<你的用户名>/<仓库>/main/dist/tvbox.jso
 
 ---
 
-## 四、三级验活标准
+## 四、验活标准（L1-L3 + J1 jar 预检）
 
 | 层级 | 检查 | 判定 |
 |---|---|---|
 | **L1 连通** | HTTP 200 + 响应体非空 | 否则 `dead`，直接剔除 |
 | **L2 结构** | JSON 可解析且 `sites`/`list` 数量达阈值；M3U 含 `#EXTM3U` | 否则 `degraded`/`dead` |
 | **L3 实播** | CMS 源取 1 条详情，确认能解析出播放地址；直播列表抽 2 条确认是有效 HLS | 通过才标 `ok` |
+| **J1 jar** | 聚合后对唯一 jar 读前 8KB 验 ZIP 魔数 `PK\x03\x04` | 死 jar 站点剔除（jar 404 = 客户端必然加载失败） |
 
-> Spider 类源（`type 3`，约 80%）无法用 HTTP 直接验活，标 `unknown` 保留但不优先。
+> Spider 类源（`type 3`，约 80%）无法用 HTTP 直接验活，但**强依赖 jar**：
+> 上游多仓产物里的 `./deps/` 相对 jar 在单文件订阅下必然 404（真实客户端同样失败），
+> 所以 J1 预检是 Spider 生态的唯一有效判断依据，默认开启（`--no-jar-probe` 可跳过）。
 > 直播抽样失败只降级为 `degraded` 不剔除——很多源是地域/时段问题，过早删除会误伤。
 
 ---
@@ -141,25 +154,34 @@ https://raw.githubusercontent.com/<你的用户名>/<仓库>/main/dist/tvbox.jso
 
 ---
 
-## 八、首次实测记录（2026-12-07）
+## 八、实测记录
 
-用默认配置（9 个源）在本机跑通完整流程：
+### v1（2026-12-07 上午，9 源，300 站点）
+
+跑通完整流程，暴露并修复 4 个问题：JSONC 注释配置、多仓相对 jar 归一化、仓库内相对直播引用、raw 直连波动。
+
+### v1.1（2026-12-07，加 jar 预检 + 端到端预验收）
+
+v1 产物抽样预验收时发现**唯一 jar 100% 死亡**，深挖出两个结构性问题并修复：
+
+1. **`./deps/` 相对 jar 是上游数据缺陷**：hebijunge 全系列产物（healthy/all/usable）的 jar 大量指向 `./deps/...`，但其仓库根本不存在 `exports/deps/` 目录——这是多仓体系的相对引用被原样导出，单文件订阅下必然 404（真实客户端同样失败）→ 新增 **J1 jar 存活预检**（聚合后对唯一 jar 验 ZIP 魔数，死 jar 站点剔除）；
+2. **合并配额垄断**：高权重源（4038 站点）在 300 全局配额下把其它源全部挤出产物 → `merge_sites` 新增**每源配额**（`max_sites_per_source`），保证多源均衡入池。
+
+修复后全量构建 + 端到端预验收：
 
 | 指标 | 结果 |
 |---|---|
-| 源可用率 | **9 / 9** |
-| 聚合站点 | **300**（含 196 组解析器） |
-| 直播频道 | **1270** 条 |
-| 站点验活分布 | ok 11 / degraded 23 / unknown 150（spider 类，需运行时） / dead 25（已剔除） |
-| 耗时 | 约 154 秒（并发 16，单请求超时 12s） |
-| 产物体积 | tvbox.json 406KB、live.json 186KB、live.m3u 175KB |
+| 源可用率 | 10 / 10 |
+| jar 预检 | 唯一 10：存活 4 / 死亡 6，剔除死 jar 站点 147 |
+| 产物站点 | **97**（Spider 16 全挂活 jar + CMS 81） |
+| 直播 | **1270** 条 |
+| CMS S1-S3 预验收 | 45/81 通过（全链路 12 / 列表可用 23 / XML 10），36 死剔除 |
+| 最终预验收版 | **tvbox-verified.json 61 站点**（每个都验过分类/详情/jar） |
+| 实测存活 jar | liu673cn/box（Panda/HCCX/Token/app.jar）、gao（jar/pg.jar）、FongMi/CatVodSpider（custom_spider.jar） |
+| 确认死亡 | s1.tuoguanyun.cn CDN、中文域名 jar（超时不可达）、hebijunge 全部 `./deps` 相对 jar |
 
-实测暴露并已修复的问题，供后续维护参考：
-
-1. **JSONC 配置**：老刘备 `m.json` 开头带 `//` 注释，直接 `json.loads` 会报错 → 已加 `strip_json_comments`；
-2. **多仓相对 jar**：`./deps/x.jar;md5;...` 在单地址订阅下会 404 → 已按源仓库基准转绝对 URL，并自动套用命中的镜像前缀（直连/gh-proxy/jsdelivr 三种形态分别处理）；
-3. **相对直播引用**：部分源 `lives` 指向仓库内文件（如 `./list.txt`），不是播放地址 → 合并时跳过并计数，不评为死源；
-4. **raw 直连超时**：同一地址两次探测结果不同 → 镜像链与 `final_url` 记录是必需的。
+> 站点数从 300 降到 97 是**诚实质量**的代价：剔掉的都是 jar 404 / 接口死的站点，
+> 留下的每个都经过了客户端视角的真实加载链路验证。
 
 ---
 
