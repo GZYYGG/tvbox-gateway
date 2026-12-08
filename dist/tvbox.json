@@ -371,22 +371,6 @@
    "jar": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/exports/deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059"
   },
   {
-   "key": "OK资源-2",
-   "name": "[322ms|我的] OK资源",
-   "type": 0,
-   "api": "http://api.okzyw.net/api.php/provide/vod/from/okm3u8/at/xml",
-   "searchable": 0,
-   "quickSearch": 1,
-   "group": "综合-采集站",
-   "_health": "degraded",
-   "_checked_at": "2026-09-30T01:53:05",
-   "_latency_ms": 821,
-   "_level": "L3",
-   "_source": null,
-   "_type": "综合-采集站",
-   "jar": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/exports/deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059"
-  },
-  {
    "key": "天涯",
    "name": "天涯",
    "type": 1,
@@ -845,6 +829,24 @@
    "jar": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/exports/deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059"
   },
   {
+   "key": "奶香香",
+   "name": "奶香 | 采集",
+   "type": 1,
+   "api": "https://naixxzy.com/api.php/provide/vod/",
+   "quickSearch": 1,
+   "searchable": 1,
+   "changeable": 1,
+   "ext": "proxy",
+   "group": "综合-采集站",
+   "_health": "healthy",
+   "_checked_at": "2026-09-28T02:06:31",
+   "_latency_ms": 115,
+   "_level": "L3",
+   "_source": null,
+   "_type": "综合-采集站",
+   "jar": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/exports/deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059"
+  },
+  {
    "key": "官源蓝光",
    "name": "💥官源蓝光💥",
    "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod/from/qq/?ac=list",
@@ -986,6 +988,22 @@
    "_health": "ok",
    "_checked_at": "2026-09-29T00:40:11",
    "_latency_ms": 390,
+   "_level": "L2",
+   "_source": null,
+   "_type": "综合-采集站",
+   "jar": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/exports/deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059"
+  },
+  {
+   "key": "聚合CMS",
+   "name": "👭聚合👭",
+   "type": 1,
+   "api": "http://150.109.94.44:1112/api.php/provide/vod/",
+   "changeable": 1,
+   "group": "综合-采集站",
+   "searchable": 1,
+   "_health": "ok",
+   "_checked_at": "2026-10-02T03:14:24",
+   "_latency_ms": 518,
    "_level": "L2",
    "_source": null,
    "_type": "综合-采集站",
@@ -1860,47 +1878,6 @@
    "jar": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/exports/deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059"
   },
   {
-   "key": "cms_ikun",
-   "name": "iKun",
-   "type": 1,
-   "api": "https://ikunzyapi.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "changeable": 1,
-   "categories": [
-    "动作片",
-    "喜剧片",
-    "爱情片",
-    "科幻片",
-    "恐怖片",
-    "剧情片",
-    "战争片",
-    "记录片",
-    "国产剧",
-    "香港剧",
-    "台湾剧",
-    "韩国剧",
-    "日本剧",
-    "欧美剧",
-    "大陆综艺",
-    "日韩综艺",
-    "国产动漫",
-    "日本动漫",
-    "动画片",
-    "爽文短剧",
-    "伦理片"
-   ],
-   "group": "综合-采集站",
-   "_health": "unknown",
-   "_checked_at": "2026-10-06T04:40:42",
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null,
-   "_type": "综合-采集站",
-   "jar": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/exports/deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059"
-  },
-  {
    "key": "d5_feifan",
    "name": "🍀┃非凡┃资源",
    "type": 1,
@@ -2044,6 +2021,17 @@
    "_health": "unknown"
   },
   {
+   "key": "FreeOK",
+   "name": "️️👌┃Fre┃影视",
+   "type": 3,
+   "api": "csp_FreeOK",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "jar": "https://raw.githubusercontent.com/liu673cn/box/main/libs/jar/Panda.jar",
+   "_health": "unknown"
+  },
+  {
    "key": "毛驴",
    "name": "🦙┃毛驴┃影视",
    "type": 3,
@@ -2069,16 +2057,6 @@
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "./lib/虎虎.json",
-   "jar": "https://raw.githubusercontent.com/liu673cn/box/main/libs/jar/Panda.jar"
-  },
-  {
-   "key": "csp_SC1080",
-   "name": "🏰┃圣城┃影视",
-   "type": 3,
-   "api": "csp_SC1080",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
    "jar": "https://raw.githubusercontent.com/liu673cn/box/main/libs/jar/Panda.jar"
   }
  ],
@@ -4383,9 +4361,9 @@
    "url": "Web"
   },
   {
-   "name": "红茶",
+   "name": "诺讯",
    "type": 0,
-   "url": "https://jx.4kdv.com/?url=",
+   "url": "https://www.nxflv.com/?url=",
    "ext": {
     "header": {
      "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
@@ -4403,29 +4381,9 @@
    }
   },
   {
-   "name": "诺讯",
-   "type": 0,
-   "url": "https://www.nxflv.com/?url=",
-   "ext": {
-    "header": {
-     "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
-    }
-   }
-  },
-  {
    "name": "虾米",
    "type": 0,
    "url": "https://jx.xmflv.com/?url=",
-   "ext": {
-    "header": {
-     "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
-    }
-   }
-  },
-  {
-   "name": "盘古",
-   "type": 0,
-   "url": "https://www.playm3u8.cn/jiexi.php?url=",
    "ext": {
     "header": {
      "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
@@ -4443,9 +4401,9 @@
    }
   },
   {
-   "name": "淘片",
+   "name": "盘古",
    "type": 0,
-   "url": "https://jx.yparse.com/index.php?url=",
+   "url": "https://www.playm3u8.cn/jiexi.php?url=",
    "ext": {
     "header": {
      "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
@@ -4453,9 +4411,9 @@
    }
   },
   {
-   "name": "ikun",
+   "name": "淘片",
    "type": 0,
-   "url": "https://jx.hls.one/?url=",
+   "url": "https://jx.yparse.com/index.php?url=",
    "ext": {
     "header": {
      "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
@@ -5162,6 +5120,12 @@
    "playerType": ""
   },
   {
+   "name": "CETV-3",
+   "type": 0,
+   "url": "http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub",
+   "playerType": ""
+  },
+  {
    "name": "Chaozhou Public Channel",
    "type": 0,
    "url": "http://113.64.146.48:1688/hls/4/index.m3u8",
@@ -5258,9 +5222,21 @@
    "playerType": ""
   },
   {
+   "name": "Fujian Children's Channel",
+   "type": 0,
+   "url": "http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8",
+   "playerType": ""
+  },
+  {
    "name": "Fujian Comprehensive Channel",
    "type": 0,
    "url": "http://120.39.52.202:5140/福建综合",
+   "playerType": ""
+  },
+  {
+   "name": "Fujian Straits TV",
+   "type": 0,
+   "url": "http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8",
    "playerType": ""
   },
   {
@@ -5345,6 +5321,12 @@
    "name": "Hunan Economy Channel",
    "type": 0,
    "url": "https://p8.vzan.com/slowlive/415983998730568937/live.m3u8",
+   "playerType": ""
+  },
+  {
+   "name": "Hunan Entertainment Channel",
+   "type": 0,
+   "url": "http://192.151.150.154/live/hnyl.m3u8",
    "playerType": ""
   },
   {
@@ -5693,6 +5675,12 @@
    "name": "Xi'an Silk Road Channel (404p) [Not 24/7]",
    "type": 0,
    "url": "http://stream2.xiancity.cn/xatv5/playlist.m3u8",
+   "playerType": ""
+  },
+  {
+   "name": "Xiamen Star TV China",
+   "type": 0,
+   "url": "http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8",
    "playerType": ""
   },
   {
@@ -8612,27 +8600,15 @@
    "playerType": ""
   },
   {
-   "name": "📺EasyTV ┃ 熵侦卫视",
-   "type": 0,
-   "url": "https://easyzz.dpdns.org/api/tv.png",
-   "playerType": ""
-  },
-  {
    "name": "🌐Guovin ┃ 全网聚合",
    "type": 0,
    "url": "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.txt",
    "playerType": ""
   },
   {
-   "name": "🎙️YY轮播 ┃ 影视公网",
+   "name": "📺EasyTV ┃ 熵侦卫视",
    "type": 0,
-   "url": "https://sub.ottiptv.cc/yylunbo.m3u",
-   "playerType": ""
-  },
-  {
-   "name": "🐯虎牙 ┃ 一起看公网",
-   "type": 0,
-   "url": "https://sub.ottiptv.cc/huyayqk.m3u",
+   "url": "https://easyzz.dpdns.org/api/tv.png",
    "playerType": ""
   },
   {
@@ -8642,21 +8618,33 @@
    "playerType": ""
   },
   {
-   "name": "🎵音乐台 ┃ 现场MV",
+   "name": "🐯虎牙 ┃ 一起看公网",
    "type": 0,
-   "url": "https://szyyds.cn/tv/live/yy.txt",
+   "url": "https://sub.ottiptv.cc/huyayqk.m3u",
    "playerType": ""
   },
   {
-   "name": "🐎小马综合 ┃ 高清直播",
+   "name": "🎙️YY轮播 ┃ 影视公网",
    "type": 0,
-   "url": "https://szyyds.cn/tv/live/x.txt",
+   "url": "https://sub.ottiptv.cc/yylunbo.m3u",
+   "playerType": ""
+  },
+  {
+   "name": "🍚饭太硬 ┃ 精选频道",
+   "type": 0,
+   "url": "https://nos.netease.com/ysf/3d75a78a0fc7ede372c03598d6d10367.m3u",
    "playerType": ""
   },
   {
    "name": "📡自动更新 ┃ 全国电视",
    "type": 0,
    "url": "https://z.szyyds.cn/iptv",
+   "playerType": ""
+  },
+  {
+   "name": "🎵音乐台 ┃ 现场MV",
+   "type": 0,
+   "url": "https://szyyds.cn/tv/live/yy.txt",
    "playerType": ""
   },
   {
@@ -8690,18 +8678,6 @@
    "playerType": ""
   },
   {
-   "name": "CCTV3",
-   "type": 0,
-   "url": "http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "playerType": ""
-  },
-  {
-   "name": "CCTV8",
-   "type": 0,
-   "url": "http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "playerType": ""
-  },
-  {
    "name": "CCTV13",
    "type": 0,
    "url": "http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8",
@@ -8728,13 +8704,13 @@
   {
    "name": "CCTV第一剧场",
    "type": 0,
-   "url": "https://live.264788.xyz/channel/diyijuchang?streamid=d81e188b59ece96b7e8f1ce34aea3ef8&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+   "url": "https://live.264788.xyz/channel/diyijuchang?streamid=e9b0fb1ca135a4aeae12944494883794&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
    "playerType": ""
   },
   {
    "name": "CCTV第一剧场",
    "type": 0,
-   "url": "https://live.264788.xyz/channel/diyijuchang?streamid=e9b0fb1ca135a4aeae12944494883794&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+   "url": "https://live.264788.xyz/channel/diyijuchang?streamid=d81e188b59ece96b7e8f1ce34aea3ef8&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
    "playerType": ""
   },
   {
@@ -8822,12 +8798,6 @@
    "playerType": ""
   },
   {
-   "name": "广东卫视",
-   "type": 0,
-   "url": "http://222.169.85.8:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "playerType": ""
-  },
-  {
    "name": "贵州卫视",
    "type": 0,
    "url": "https://live.264788.xyz/channel/guizhouweishi?streamid=091bd59ea031989839c23459bb8cc9d4&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
@@ -8854,12 +8824,6 @@
   {
    "name": "江西卫视",
    "type": 0,
-   "url": "http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "playerType": ""
-  },
-  {
-   "name": "江西卫视",
-   "type": 0,
    "url": "https://live.264788.xyz/channel/jiangxiweishi?streamid=555198f31caa33506ac6abb70d788959&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
    "playerType": ""
   },
@@ -8872,13 +8836,13 @@
   {
    "name": "宁夏卫视",
    "type": 0,
-   "url": "https://live.264788.xyz/channel/ningxiaweishi?streamid=e1236348f815c36a0429357e5b5c5f10&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+   "url": "https://live.264788.xyz/channel/ningxiaweishi?streamid=551474d02bee1c160e1692e22c45ddba&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
    "playerType": ""
   },
   {
    "name": "宁夏卫视",
    "type": 0,
-   "url": "https://live.264788.xyz/channel/ningxiaweishi?streamid=551474d02bee1c160e1692e22c45ddba&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+   "url": "https://live.264788.xyz/channel/ningxiaweishi?streamid=e1236348f815c36a0429357e5b5c5f10&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
    "playerType": ""
   },
   {
@@ -8920,25 +8884,25 @@
   {
    "name": "四川卫视",
    "type": 0,
-   "url": "https://live.264788.xyz/channel/sichuanweishi4k?streamid=21be5901ee81559c827dc84e46f26452&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+   "url": "https://live.264788.xyz/channel/sichuanweishi4k?streamid=401bf692a1a8b91298f26077d53316d6&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
    "playerType": ""
   },
   {
    "name": "四川卫视",
    "type": 0,
-   "url": "https://live.264788.xyz/channel/sichuanweishi4k?streamid=401bf692a1a8b91298f26077d53316d6&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-   "playerType": ""
-  },
-  {
-   "name": "西藏卫视",
-   "type": 0,
-   "url": "http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "url": "https://live.264788.xyz/channel/sichuanweishi4k?streamid=21be5901ee81559c827dc84e46f26452&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
    "playerType": ""
   },
   {
    "name": "西藏卫视",
    "type": 0,
    "url": "https://live.264788.xyz/channel/xizangweishi?streamid=4b4e8ea919f1cfd5e43deed1d1675251&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+   "playerType": ""
+  },
+  {
+   "name": "新疆卫视",
+   "type": 0,
+   "url": "http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd;http://218.84.12.186:8001/hls/main/playlist.m3u8zxinjd",
    "playerType": ""
   },
   {
@@ -8968,25 +8932,25 @@
   {
    "name": "浙江卫视",
    "type": 0,
-   "url": "http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
-   "playerType": ""
-  },
-  {
-   "name": "浙江卫视",
-   "type": 0,
    "url": "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8?",
    "playerType": ""
   },
   {
    "name": "浙江卫视",
    "type": 0,
-   "url": "http://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8",
+   "url": "http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
    "playerType": ""
   },
   {
    "name": "浙江卫视",
    "type": 0,
-   "url": "http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
+   "url": "http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8",
+   "playerType": ""
+  },
+  {
+   "name": "浙江卫视",
+   "type": 0,
+   "url": "http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
    "playerType": ""
   },
   {
@@ -9011,12 +8975,6 @@
    "name": "内蒙古卫视",
    "type": 0,
    "url": "https://live.264788.xyz/channel/neimengguweishi?streamid=81a015dbecf3031d7d847b7a9b059f67&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-   "playerType": ""
-  },
-  {
-   "name": "内蒙古卫视",
-   "type": 0,
-   "url": "https://live.264788.xyz/channel/neimengguweishi?streamid=3e7340acf8869ac1c7dad1bb836dcd35&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
    "playerType": ""
   },
   {
@@ -9466,6 +9424,12 @@
   {
    "name": "浙江少儿",
    "type": 0,
+   "url": "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
+   "playerType": ""
+  },
+  {
+   "name": "浙江少儿",
+   "type": 0,
    "url": "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8?",
    "playerType": ""
   },
@@ -9473,12 +9437,6 @@
    "name": "浙江少儿",
    "type": 0,
    "url": "http://ali-vl.cztv.com/channels/lantian/channel008/360p.m3u8",
-   "playerType": ""
-  },
-  {
-   "name": "浙江少儿",
-   "type": 0,
-   "url": "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
    "playerType": ""
   },
   {
@@ -9515,12 +9473,6 @@
    "name": "喜羊羊与灰太狼",
    "type": 0,
    "url": "https://live.metshop.top/huya/23865080",
-   "playerType": ""
-  },
-  {
-   "name": "海绵宝宝",
-   "type": 0,
-   "url": "https://live.metshop.top/douyu/3949681",
    "playerType": ""
   },
   {
@@ -9622,13 +9574,13 @@
   {
    "name": "云和新闻综合",
    "type": 0,
-   "url": "http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8",
+   "url": "http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8?zzhed",
    "playerType": ""
   },
   {
    "name": "云和新闻综合",
    "type": 0,
-   "url": "http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8?zzhed",
+   "url": "http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8",
    "playerType": ""
   },
   {
@@ -9718,13 +9670,13 @@
   {
    "name": "余杭未来E",
    "type": 0,
-   "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8",
+   "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8?zzhed",
    "playerType": ""
   },
   {
    "name": "余杭未来E",
    "type": 0,
-   "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8?zzhed",
+   "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8",
    "playerType": ""
   },
   {
@@ -9767,6 +9719,12 @@
    "name": "剑阁综合",
    "type": 0,
    "url": "https://m3u8.channel.dzsm.com/nmip-media/channellive/channel105549/playlist.m3u8",
+   "playerType": ""
+  },
+  {
+   "name": "南京教科",
+   "type": 0,
+   "url": "http://nklive.nbs.cn/hls/75b3c462-b831-4de7-a34b-5d3221db2069/index.m3u8",
    "playerType": ""
   },
   {
@@ -9962,6 +9920,24 @@
    "playerType": ""
   },
   {
+   "name": "平遥新闻综合",
+   "type": 0,
+   "url": "https://tntgjhjb.live.sxmty.com/live/hls/3a4585ac11ec4e1bb07b419101b370c3/baf63e2b313440c2a25d7859f9b73b05-1.m3u8?zshanxd",
+   "playerType": ""
+  },
+  {
+   "name": "广元公共",
+   "type": 0,
+   "url": "https://m3u8.channel.dzsm.com/nmip-media/channellive/channel101257/playlist.m3u8",
+   "playerType": ""
+  },
+  {
+   "name": "广元综合",
+   "type": 0,
+   "url": "https://m3u8.channel.dzsm.com/nmip-media/channellive/channel100999/playlist.m3u8",
+   "playerType": ""
+  },
+  {
    "name": "广安公共",
    "type": 0,
    "url": "http://live1.gatv.com.cn:85/live/GGPD.m3u8",
@@ -9983,6 +9959,12 @@
    "name": "广州新闻",
    "type": 0,
    "url": "http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b5623728434d367&txTime=18d57929bd3",
+   "playerType": ""
+  },
+  {
+   "name": "广州综合",
+   "type": 0,
+   "url": "https://tencentplaybusiness.gztv.com/live/zonghes.m3u8",
    "playerType": ""
   },
   {
@@ -10042,6 +10024,12 @@
   {
    "name": "开化国家公园",
    "type": 0,
+   "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed",
+   "playerType": ""
+  },
+  {
+   "name": "开化国家公园",
+   "type": 0,
    "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8",
    "playerType": ""
   },
@@ -10049,12 +10037,6 @@
    "name": "开化国家公园",
    "type": 0,
    "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8zzhed#http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8",
-   "playerType": ""
-  },
-  {
-   "name": "开化国家公园",
-   "type": 0,
-   "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed",
    "playerType": ""
   },
   {
@@ -10120,13 +10102,13 @@
   {
    "name": "文成综合",
    "type": 0,
-   "url": "http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed?",
+   "url": "http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed",
    "playerType": ""
   },
   {
    "name": "文成综合",
    "type": 0,
-   "url": "http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed",
+   "url": "http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed?",
    "playerType": ""
   },
   {
@@ -10156,13 +10138,13 @@
   {
    "name": "新野综合",
    "type": 0,
-   "url": "http://tvpull.dxhmt.cn:9081/tv/11329-1.m3u8",
+   "url": "http://tvpull.dxhmt.cn:9081/tv/11329-1.m3u8?zhend?",
    "playerType": ""
   },
   {
    "name": "新野综合",
    "type": 0,
-   "url": "http://tvpull.dxhmt.cn:9081/tv/11329-1.m3u8?zhend?",
+   "url": "http://tvpull.dxhmt.cn:9081/tv/11329-1.m3u8",
    "playerType": ""
   },
   {
@@ -10214,6 +10196,12 @@
    "playerType": ""
   },
   {
+   "name": "朝天综合",
+   "type": 0,
+   "url": "https://m3u8.channel.dzsm.com/nmip-media/channellive/channel104601/playlist.m3u8",
+   "playerType": ""
+  },
+  {
    "name": "松潘新闻综合",
    "type": 0,
    "url": "http://live.spccmc.com:90/live/spxwzh.m3u8",
@@ -10256,6 +10244,18 @@
    "playerType": ""
   },
   {
+   "name": "武进新闻",
+   "type": 0,
+   "url": "https://live.wjyanghu.com/live/CH1.m3u8",
+   "playerType": ""
+  },
+  {
+   "name": "武进生活",
+   "type": 0,
+   "url": "http://live.wjyanghu.com/live/CH2.m3u8",
+   "playerType": ""
+  },
+  {
    "name": "永嘉新闻综合",
    "type": 0,
    "url": "http://l.cztvcloud.com/channels/lantian/SXyongjia1/720p.m3u8",
@@ -10294,13 +10294,13 @@
   {
    "name": "汶川新闻综合",
    "type": 0,
-   "url": "http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd#rtmp://tv.mcrm.org.cn:1935/channellive/tv01",
+   "url": "http://live.iwcmt.cn:90/live/zhxw.m3u8?zsicd",
    "playerType": ""
   },
   {
    "name": "汶川新闻综合",
    "type": 0,
-   "url": "http://live.iwcmt.cn:90/live/zhxw.m3u8?zsicd",
+   "url": "http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd#rtmp://tv.mcrm.org.cn:1935/channellive/tv01",
    "playerType": ""
   },
   {
@@ -10324,25 +10324,19 @@
   {
    "name": "泸县新闻综合",
    "type": 0,
-   "url": "http://lxfile.lxxcb.cn/nmip-media/channellive/channel103799/playlist.m3u8?zsicd",
-   "playerType": ""
-  },
-  {
-   "name": "泸县新闻综合",
-   "type": 0,
    "url": "http://lxfile.lxxcb.cn:80/nmip-media/channellive/channel103799/playlist.m3u8",
    "playerType": ""
   },
   {
    "name": "泸县新闻综合",
    "type": 0,
-   "url": "https://m3u8channel.ganzitv.com/nmip-media/channellive/channel1/playlist.m3u8",
+   "url": "http://lxfile.lxxcb.cn/nmip-media/channellive/channel103799/playlist.m3u8",
    "playerType": ""
   },
   {
    "name": "泸县新闻综合",
    "type": 0,
-   "url": "http://lxfile.lxxcb.cn/nmip-media/channellive/channel103799/playlist.m3u8",
+   "url": "http://lxfile.lxxcb.cn/nmip-media/channellive/channel103799/playlist.m3u8?zsicd",
    "playerType": ""
   },
   {
@@ -10378,25 +10372,13 @@
   {
    "name": "浙江公共新闻",
    "type": 0,
-   "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
+   "url": "http://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
    "playerType": ""
   },
   {
    "name": "浙江公共新闻",
    "type": 0,
-   "url": "http://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
-   "playerType": ""
-  },
-  {
-   "name": "浙江国际",
-   "type": 0,
-   "url": "http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
-   "playerType": ""
-  },
-  {
-   "name": "浙江国际",
-   "type": 0,
-   "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
+   "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
    "playerType": ""
   },
   {
@@ -10408,13 +10390,25 @@
   {
    "name": "浙江国际",
    "type": 0,
-   "url": "http://ali-m-l.cztv.com/channels/lantian/channel010/720p.m3u8",
+   "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
    "playerType": ""
   },
   {
    "name": "浙江国际",
    "type": 0,
    "url": "http://ali-vl.cztv.com/channels/lantian/channel010/360p.m3u8",
+   "playerType": ""
+  },
+  {
+   "name": "浙江国际",
+   "type": 0,
+   "url": "http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
+   "playerType": ""
+  },
+  {
+   "name": "浙江国际",
+   "type": 0,
+   "url": "http://ali-m-l.cztv.com/channels/lantian/channel010/720p.m3u8",
    "playerType": ""
   },
   {
@@ -10510,7 +10504,7 @@
   {
    "name": "浙江经济",
    "type": 0,
-   "url": "http://ali-m-l.cztv.com/channels/lantian/channel03/720p.m3u8",
+   "url": "http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
    "playerType": ""
   },
   {
@@ -10522,7 +10516,7 @@
   {
    "name": "浙江经济",
    "type": 0,
-   "url": "http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
+   "url": "http://ali-m-l.cztv.com/channels/lantian/channel03/720p.m3u8",
    "playerType": ""
   },
   {
@@ -10534,13 +10528,13 @@
   {
    "name": "浙江经济生活",
    "type": 0,
-   "url": "http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8",
+   "url": "http://ali-vl.cztv.com/channels/lantian/channel003/360p.m3u8",
    "playerType": ""
   },
   {
    "name": "浙江经济生活",
    "type": 0,
-   "url": "http://ali-vl.cztv.com/channels/lantian/channel003/360p.m3u8",
+   "url": "http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8",
    "playerType": ""
   },
   {
@@ -10646,12 +10640,6 @@
    "playerType": ""
   },
   {
-   "name": "甘孜综合",
-   "type": 0,
-   "url": "http://tv.drs.ganzitv.com:8100/channellive/gztv.flv",
-   "playerType": ""
-  },
-  {
    "name": "番禺综合",
    "type": 0,
    "url": "http://video.epaper.pybtv.cn:8080/live/rtmp_live_demo.flv",
@@ -10690,12 +10678,6 @@
   {
    "name": "福建旅游",
    "type": 0,
-   "url": "https://live.264788.xyz/channel/fujianlvyou?streamid=8f26765ebf367079cef58c6b7752da1e&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-   "playerType": ""
-  },
-  {
-   "name": "福建旅游",
-   "type": 0,
    "url": "https://live.264788.xyz/channel/fujianlvyou?streamid=221239fcf3c7edb274f2f0760fe47f96&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
    "playerType": ""
   },
@@ -10726,13 +10708,13 @@
   {
    "name": "缙云综合",
    "type": 0,
-   "url": "http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?zzhed?",
+   "url": "http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?zzhed",
    "playerType": ""
   },
   {
    "name": "缙云综合",
    "type": 0,
-   "url": "http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?zzhed",
+   "url": "http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?zzhed?",
    "playerType": ""
   },
   {
@@ -10772,12 +10754,6 @@
    "playerType": ""
   },
   {
-   "name": "荆门新闻综合",
-   "type": 0,
-   "url": "http://stream.jmtv.com.cn/xwzh/sd/live.m3u8",
-   "playerType": ""
-  },
-  {
    "name": "荥经综合",
    "type": 0,
    "url": "https://m3u8channel-yj.yunxya.com/nmip-media/channellive/channel101140/playlist.m3u8",
@@ -10786,13 +10762,13 @@
   {
    "name": "荥阳综合",
    "type": 0,
-   "url": "http://tvpull.dxhmt.cn:9081/tv/10182-1.m3u8",
+   "url": "http://tvpull.dxhmt.cn:9081/tv/10182-1.m3u8?zhend",
    "playerType": ""
   },
   {
    "name": "荥阳综合",
    "type": 0,
-   "url": "http://tvpull.dxhmt.cn:9081/tv/10182-1.m3u8?zhend",
+   "url": "http://tvpull.dxhmt.cn:9081/tv/10182-1.m3u8",
    "playerType": ""
   },
   {
@@ -10822,12 +10798,6 @@
   {
    "name": "萧山生活",
    "type": 0,
-   "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed",
-   "playerType": ""
-  },
-  {
-   "name": "萧山生活",
-   "type": 0,
    "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8",
    "playerType": ""
   },
@@ -10835,6 +10805,12 @@
    "name": "萧山生活",
    "type": 0,
    "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed?",
+   "playerType": ""
+  },
+  {
+   "name": "萧山生活",
+   "type": 0,
+   "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed",
    "playerType": ""
   },
   {
@@ -11032,13 +11008,13 @@
   {
    "name": "龙游生活娱乐",
    "type": 0,
-   "url": "http://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8?zzhed",
+   "url": "https://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8",
    "playerType": ""
   },
   {
    "name": "龙游生活娱乐",
    "type": 0,
-   "url": "https://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8",
+   "url": "http://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8?zzhed",
    "playerType": ""
   },
   {
@@ -11204,15 +11180,21 @@
    "playerType": ""
   },
   {
-   "name": "风云音乐",
+   "name": "音乐欣赏",
    "type": 0,
-   "url": "https://live.264788.xyz/channel/fengyunyinyue?streamid=1b41fb9153cba3ee19bd5d1b323da27e&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+   "url": "http://61.221.215.25:8800/hls/49/index.m3u8",
    "playerType": ""
   },
   {
    "name": "风云音乐",
    "type": 0,
    "url": "https://live.264788.xyz/channel/fengyunyinyue?streamid=be37d16b874e7ba11dd383d7ecd75752&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+   "playerType": ""
+  },
+  {
+   "name": "风云音乐",
+   "type": 0,
+   "url": "https://live.264788.xyz/channel/fengyunyinyue?streamid=1b41fb9153cba3ee19bd5d1b323da27e&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
    "playerType": ""
   },
   {
@@ -11318,7 +11300,7 @@
    "playerType": ""
   },
   {
-   "name": "2026-12-07 06:13:06",
+   "name": "2026-12-08 12:12:39",
    "type": 0,
    "url": "https://vd2.bdstatic.com/mda-sctj0f6r4u1bpebc/1080p/cae_h264/1774706523506678171/mda-sctj0f6r4u1bpebc.mp4",
    "playerType": ""
@@ -11327,24 +11309,6 @@
    "name": "www.izbds.com",
    "type": 0,
    "url": "https://vd2.bdstatic.com/mda-sctj0f6r4u1bpebc/1080p/cae_h264/1774706523506678171/mda-sctj0f6r4u1bpebc.mp4",
-   "playerType": ""
-  },
-  {
-   "name": "综合",
-   "type": 0,
-   "url": "http://193.123.86.190:14888/TV/iptv.php",
-   "playerType": ""
-  },
-  {
-   "name": "平台直播",
-   "type": 0,
-   "url": "http://118.89.172.248:8025/jar/zb.php",
-   "playerType": ""
-  },
-  {
-   "name": "Guovin",
-   "type": 0,
-   "url": "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u",
    "playerType": ""
   },
   {
@@ -12088,6 +12052,12 @@
   {
    "name": "内蒙古卫视",
    "type": 0,
+   "url": "https://live.264788.xyz/channel/neimengguweishi?streamid=3e7340acf8869ac1c7dad1bb836dcd35&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+   "playerType": ""
+  },
+  {
+   "name": "内蒙古卫视",
+   "type": 0,
    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nmgws",
    "playerType": ""
   },
@@ -12296,12 +12266,6 @@
    "playerType": ""
   },
   {
-   "name": "广州综合",
-   "type": 0,
-   "url": "https://tencentplaybusiness.gztv.com/live/zonghes.m3u8",
-   "playerType": ""
-  },
-  {
    "name": "湖州公共",
    "type": 0,
    "url": "http://hzcm-live.media.hugd.com/1e6b554b9ab74513958c0e1ffe664d22/9acaa7634309494cb29a85eb12136607.m3u8?auth_key=2272900830-9a2389b8bf4e49d580d4ad807423d326-0-ea78a5c7a678c436263582d368f5009e",
@@ -12467,6 +12431,12 @@
    "name": "福建经济",
    "type": 0,
    "url": "http://satellitepull.cnr.cn/live/wx32fjdnjjgb/playlist.m3u8",
+   "playerType": ""
+  },
+  {
+   "name": "福建旅游",
+   "type": 0,
+   "url": "https://live.264788.xyz/channel/fujianlvyou?streamid=8f26765ebf367079cef58c6b7752da1e&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
    "playerType": ""
   },
   {
@@ -12671,6 +12641,24 @@
    "name": "闯关东",
    "type": 0,
    "url": "http://173.208.234.146/live/lbchuangguandong.m3u8",
+   "playerType": ""
+  },
+  {
+   "name": "综合",
+   "type": 0,
+   "url": "http://193.123.86.190:14888/TV/iptv.php",
+   "playerType": ""
+  },
+  {
+   "name": "平台直播",
+   "type": 0,
+   "url": "http://118.89.172.248:8025/jar/zb.php",
+   "playerType": ""
+  },
+  {
+   "name": "Guovin",
+   "type": 0,
+   "url": "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u",
    "playerType": ""
   },
   {
