@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T16:32:06+08:00",
-  "elapsed_sec": 22.9,
+  "updated_at": "2026-12-15T22:36:04+08:00",
+  "elapsed_sec": 25.2,
   "sources": [
     {
       "id": "iptv-org-cn",
@@ -10,7 +10,7 @@
       "ok": true,
       "final_url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
       "err": "",
-      "latency_ms": 88,
+      "latency_ms": 89,
       "sites": 0,
       "parses": 0,
       "lives": 164,
@@ -33,13 +33,13 @@
       "ok": true,
       "final_url": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/exports/healthy.json",
       "err": "",
-      "latency_ms": 199,
-      "sites": 144,
-      "parses": 175,
-      "lives": 695,
+      "latency_ms": 315,
+      "sites": 142,
+      "parses": 200,
+      "lives": 785,
       "health": {
         "status": "ok",
-        "sites_ok": 32,
+        "sites_ok": 31,
         "sites_degraded": 8,
         "sites_unknown": 0,
         "sites_dead": 0,
@@ -47,7 +47,7 @@
           "status": "degraded",
           "alive": 0,
           "checked": 8,
-          "total": 600,
+          "total": 697,
           "reason": "samples-failed"
         }
       },
@@ -61,21 +61,21 @@
       "ok": true,
       "final_url": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/exports/all.json",
       "err": "",
-      "latency_ms": 284,
-      "sites": 4979,
-      "parses": 175,
-      "lives": 695,
+      "latency_ms": 268,
+      "sites": 5417,
+      "parses": 200,
+      "lives": 785,
       "health": {
         "status": "ok",
-        "sites_ok": 31,
-        "sites_degraded": 1438,
-        "sites_unknown": 2959,
-        "sites_dead": 431,
+        "sites_ok": 29,
+        "sites_degraded": 1447,
+        "sites_unknown": 3390,
+        "sites_dead": 430,
         "live": {
           "status": "degraded",
           "alive": 0,
           "checked": 8,
-          "total": 600,
+          "total": 697,
           "reason": "samples-failed"
         }
       },
@@ -89,7 +89,7 @@
       "ok": true,
       "final_url": "https://raw.githubusercontent.com/niubihu1/tvbox/main/1.json",
       "err": "",
-      "latency_ms": 147,
+      "latency_ms": 152,
       "sites": 197,
       "parses": 15,
       "lives": 14,
@@ -116,16 +116,16 @@
       "ok": true,
       "final_url": "https://live.zbds.top/tv/iptv4.txt",
       "err": "",
-      "latency_ms": 956,
+      "latency_ms": 440,
       "sites": 0,
       "parses": 0,
-      "lives": 441,
+      "lives": 427,
       "health": {
         "live": {
           "status": "ok",
           "alive": 2,
           "checked": 7,
-          "total": 441
+          "total": 427
         },
         "status": "ok"
       },
@@ -139,7 +139,7 @@
       "ok": true,
       "final_url": "https://guovin.github.io/iptv-api/ipv4.m3u",
       "err": "",
-      "latency_ms": 155,
+      "latency_ms": 153,
       "sites": 0,
       "parses": 0,
       "lives": 277,
@@ -162,7 +162,7 @@
       "ok": true,
       "final_url": "https://fastly.jsdelivr.net/gh/fswws/tvbox-source@main/tvbox.json",
       "err": "",
-      "latency_ms": 329,
+      "latency_ms": 313,
       "sites": 19,
       "parses": 0,
       "lives": 30,
@@ -189,7 +189,7 @@
       "ok": true,
       "final_url": "https://raw.githubusercontent.com/liu673cn/box/main/m.json",
       "err": "",
-      "latency_ms": 175,
+      "latency_ms": 68,
       "sites": 234,
       "parses": 27,
       "lives": 3,
@@ -217,7 +217,7 @@
       "ok": true,
       "final_url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
       "err": "",
-      "latency_ms": 115,
+      "latency_ms": 130,
       "sites": 152,
       "parses": 8,
       "lives": 5,
@@ -244,7 +244,7 @@
       "ok": true,
       "final_url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
       "err": "",
-      "latency_ms": 210,
+      "latency_ms": 63,
       "sites": 298,
       "parses": 11,
       "lives": 2,
@@ -269,18 +269,18 @@
   "sources_total": 10,
   "totals": {
     "sites": 110,
-    "parses": 189,
-    "lives": 1412
+    "parses": 213,
+    "lives": 1496
   },
   "site_merge": {
-    "duplicated": 50,
+    "duplicated": 46,
     "kept": 257,
     "dropped_spider_placeholder": 0
   },
   "jar_preflight": {
-    "checked": 11,
+    "checked": 10,
     "ok": 4,
-    "dead": 7,
+    "dead": 6,
     "dropped_sites": 147
   },
   "settings": {
