@@ -64,6 +64,23 @@ jobs:
               print(f"| {x['id']} | {h} | {x['sites']} | {x['lives']} | {x['latency_ms']}ms |")
           PY
 
+      - name: Verify + Speedtest
+        if: inputs.skip_site_probe != 'true'
+        shell: bash
+        run: |
+          python verify_dist.py --timeout 10 || true
+          python speedtest.py --timeout 8 --concurrency 8 || true
+          echo "### 预验收 + 测速" >> $GITHUB_STEP_SUMMARY
+          python - <<'PY' >> $GITHUB_STEP_SUMMARY
+          import json, os
+          if os.path.exists("dist/verify_report.json"):
+              v = json.load(open("dist/verify_report.json", encoding="utf-8"))["summary"]
+              print(f"- 预验收：CMS 通过 {sum(v['cms'][k] for k in ('ok_xml','ok_full','ok_list'))}，保留 {v['sites_kept']} 站点")
+          if os.path.exists("dist/speed_report.json"):
+              s = json.load(open("dist/speed_report.json", encoding="utf-8"))["summary"]
+              print(f"- 测速：CMS fast {s['cms_fast']}/{s['cms_total']}，fast 版产物 {s['live_keep']} 直播组")
+          PY
+
       - name: Commit results
         shell: bash
         run: |
