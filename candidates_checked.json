@@ -1,0 +1,2467 @@
+{
+  "checked_at": "2026-12-20T21:09:21+0800",
+  "total": 164,
+  "parsed": 152,
+  "candidates": [
+    {
+      "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u",
+      "kind": "m3u",
+      "stars": 30417,
+      "repos": [
+        "youhunwl/TVAPP"
+      ],
+      "status": "parsed",
+      "entries": 473,
+      "alive": 2,
+      "probed": 2,
+      "score": 1.0,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
+      "kind": "m3u",
+      "stars": 30417,
+      "repos": [
+        "youhunwl/TVAPP"
+      ],
+      "status": "parsed",
+      "entries": 1619,
+      "alive": 2,
+      "probed": 2,
+      "score": 1.0,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u",
+      "kind": "m3u",
+      "stars": 30417,
+      "repos": [
+        "youhunwl/TVAPP"
+      ],
+      "status": "parsed",
+      "entries": 123,
+      "alive": 2,
+      "probed": 2,
+      "score": 0.884,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u",
+      "kind": "m3u",
+      "stars": 30417,
+      "repos": [
+        "youhunwl/TVAPP"
+      ],
+      "status": "parsed",
+      "entries": 1226,
+      "alive": 1,
+      "probed": 2,
+      "score": 0.65,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/5000个直播源全部有效.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 5181,
+      "alive": 1,
+      "probed": 2,
+      "score": 0.65,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/maoystv/6/main/000.json",
+      "kind": "tvbox",
+      "stars": 30417,
+      "repos": [
+        "youhunwl/TVAPP"
+      ],
+      "status": "parsed",
+      "entries": 179,
+      "alive": 1,
+      "probed": 4,
+      "score": 0.444,
+      "note": "sites=174 lives=5",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/安徽农大2021.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 277,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.3,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/移动ipv6.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 288,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.3,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/广播电台202506.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 424,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.3,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/国外电视台202409.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 666,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.3,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/台湾香港澳门202506.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 202,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.3,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/国内电视台202509.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 1063,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.3,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/安徽电信IPTV组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 203,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.3,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/四川电信.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 203,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.3,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/四川电信rtp组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 212,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.3,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/安徽移动.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 954,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.3,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/湖南电信组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 201,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.3,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/武汉电信最新组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 213,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.3,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/河北电信组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 231,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.3,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/广东电信IPTV组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 319,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.3,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/河北联通.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 315,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.3,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/江西电信组播源.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 427,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.3,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/河北联通组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 328,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.3,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/河南联通组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 215,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.3,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/江西联通.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 204,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.3,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/山东电信组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 272,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.3,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/山东青岛联通.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 214,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.3,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/山东电信2025.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 248,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.3,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/GGTV424个源全部可用.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 417,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.3,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/山东移动.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 257,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.3,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/台湾香港海外202005.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 298,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.3,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/安徽农大.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 577,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.3,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv6.m3u",
+      "kind": "m3u",
+      "stars": 30417,
+      "repos": [
+        "youhunwl/TVAPP"
+      ],
+      "status": "parsed",
+      "entries": 862,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.3,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/BigBigGrandG/IPTV-URL/release/Gather.m3u",
+      "kind": "m3u",
+      "stars": 30417,
+      "repos": [
+        "youhunwl/TVAPP"
+      ],
+      "status": "parsed",
+      "entries": 1955,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.3,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u",
+      "kind": "m3u",
+      "stars": 30417,
+      "repos": [
+        "youhunwl/TVAPP"
+      ],
+      "status": "parsed",
+      "entries": 1303,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.3,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/国内地方台202005.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 1809,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.3,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/贵州移动.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 197,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.295,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/湖南移动.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 192,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.288,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/江西电信.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 189,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.283,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/山西移动组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 184,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.276,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/chitue/dongliTV/main/api.json",
+      "kind": "tvbox",
+      "stars": 30417,
+      "repos": [
+        "youhunwl/TVAPP"
+      ],
+      "status": "parsed",
+      "entries": 105,
+      "alive": 1,
+      "probed": 6,
+      "score": 0.274,
+      "note": "sites=93 lives=12",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/山东联通.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 179,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.269,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/山东联通组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 179,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.269,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/云南电信组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 175,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.263,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/广西移动.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 174,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.261,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/浙江移动.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 170,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.255,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/移动IPV6IPTV直播源.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 168,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.252,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/国家直播源160多个全部有效.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 167,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.251,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/贵州电信组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 166,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.249,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/河南电信组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 165,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.247,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/内蒙古联通udp组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 162,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.243,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/浙江电信.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 161,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.241,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/重庆电信.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 155,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.232,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/广东电信RTSP.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 152,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.228,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/天津联通组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 149,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.224,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/安徽广电.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 149,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.224,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/上海电信组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 148,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.222,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/上海联通IPTV直播源.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 147,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.221,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/河南联通.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 147,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.221,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/广东移动组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 147,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.221,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/陕西地方台.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 143,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.214,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/河北电信IPTV.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 143,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.214,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/海南电信组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 143,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.214,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/湖南电信IPTV.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 142,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.213,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/北京联通组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 138,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.207,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/浙江电信组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 138,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.207,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/福建电信组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 137,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.206,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/湖北电信组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 134,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.201,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/山东电信rtsp.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 134,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.201,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/内蒙古电信组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 132,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.198,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/重庆联通单播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 131,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.197,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/福建联通单播源.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 130,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.195,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/北京移动组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 129,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.194,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/上海联通IPTV组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 129,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.194,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/重庆联通rtp组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 129,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.194,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/陕西电信组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 127,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.191,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/福建移动.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 127,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.191,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/平顶山学院教育网IPTV.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 127,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.191,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/黑龙江移动.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 123,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.184,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "kind": "m3u",
+      "stars": 30417,
+      "repos": [
+        "youhunwl/TVAPP"
+      ],
+      "status": "parsed",
+      "entries": 122,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.183,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/轮播_爱奇艺CIBN华数NewTV虎牙战旗-202005.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 121,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.181,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/广西电信rtsp.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 120,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.18,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/北京电信组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 119,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.178,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/广西电信组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 119,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.178,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/CCTV+卫视+北京+凤凰+探索+星空卫视-北京邮电大学校园网.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 119,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.178,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/重庆移动组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 118,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.177,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/四川移动组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 118,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.177,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/江苏泰州电信.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 118,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.177,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/辽宁电信.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 118,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.177,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/湖北移动rtsp.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 116,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.174,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/广东有线组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 115,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.172,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/辽宁联通组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 115,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.172,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/全国景区源2025.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 114,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.171,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/甘肃移动.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 114,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.171,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/福建电信单播源.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 113,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.169,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/天津电信组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 112,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.168,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/安徽联通IPTV.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 111,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.167,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/安徽电信.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 110,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.165,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/陕西电信.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 109,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.164,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/陕西移动.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 105,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.158,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/天途云.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 105,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.158,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/福建联通组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 104,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.156,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/易视腾湖北省武汉市移动.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 104,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.156,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/重庆电信组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 103,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.154,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/江苏电信.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 102,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.153,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/江西移动.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 102,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.153,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/贵州联通组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 100,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.15,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/甘肃电信组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 98,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.147,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/浙江联通.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 98,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.147,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/贵州联通.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 97,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.145,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/大连联通IPTV组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 96,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.144,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u",
+      "kind": "m3u",
+      "stars": 30417,
+      "repos": [
+        "youhunwl/TVAPP"
+      ],
+      "status": "parsed",
+      "entries": 96,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.144,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/山西太原联通组播IPTV.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 94,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.141,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/腾讯云.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 94,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.141,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/黑龙江联通组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 92,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.138,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/四川联通组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 89,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.134,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/湖南联通组播源.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 87,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.131,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/江苏电信组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 87,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.131,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/江苏南京电信2.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 86,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.129,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/黑龙江移动2021.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 85,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.128,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/山东有线.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 83,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.124,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u",
+      "kind": "m3u",
+      "stars": 30417,
+      "repos": [
+        "youhunwl/TVAPP"
+      ],
+      "status": "parsed",
+      "entries": 82,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.123,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/四川广电.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 81,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.121,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/央视+卫视+NewTV广西移动源.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 81,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.121,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/内蒙联通单播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 79,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.118,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/四川联通.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 77,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.115,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/CCTV+卫视-上海联通源.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 76,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.114,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/广东联通组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 76,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.114,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/辽宁联通.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 76,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.114,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/重庆广电cqccn.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 75,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.112,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/北京移动.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 75,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.112,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/湖北联通组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 75,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.112,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/内蒙古电信单播rtsp.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 75,
+      "alive": 0,
+      "probed": 1,
+      "score": 0.112,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/陕西移动组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 73,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.11,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/百视TV.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 67,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.101,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/广西联通IPTV.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 67,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.101,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/海南联通组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 66,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.099,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/广东iptv.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 58,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.087,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u",
+      "kind": "m3u",
+      "stars": 30417,
+      "repos": [
+        "youhunwl/TVAPP"
+      ],
+      "status": "parsed",
+      "entries": 58,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.087,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/湖南联通.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 57,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.085,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/广东联通.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 51,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.076,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+      "kind": "tvbox",
+      "stars": 30417,
+      "repos": [
+        "youhunwl/TVAPP"
+      ],
+      "status": "parsed",
+      "entries": 51,
+      "alive": 0,
+      "probed": 3,
+      "score": 0.076,
+      "note": "sites=48 lives=3",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/北京联通.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 50,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.075,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/湖北电信.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 48,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.072,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/江苏南京电信.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 45,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.068,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/上海电信.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 44,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.066,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/上海移动.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 43,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.065,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/轮播_华数.黑莓.NewTV.SiTV.CIBN.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 43,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.065,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/辽宁移动.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 42,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.063,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/山西联通iptv.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 40,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.06,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/黑龙江移动iptv.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 38,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.057,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/CCTV付费频道.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "parsed",
+      "entries": 9,
+      "alive": 0,
+      "probed": 2,
+      "score": 0.013,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/广东电信iptv.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "fetch-fail",
+      "entries": 0,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.0,
+      "note": "https://fastly.jsdelivr.net/gh/imDazui/Tvlist-awesome-m3u-m3",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/江苏移动IPTV.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "fetch-fail",
+      "entries": 0,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.0,
+      "note": "https://fastly.jsdelivr.net/gh/imDazui/Tvlist-awesome-m3u-m3",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/吉林电信IPTV组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "fetch-fail",
+      "entries": 0,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.0,
+      "note": "https://fastly.jsdelivr.net/gh/imDazui/Tvlist-awesome-m3u-m3",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/我的播放源.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "fetch-fail",
+      "entries": 0,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.0,
+      "note": "https://fastly.jsdelivr.net/gh/imDazui/Tvlist-awesome-m3u-m3",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/新疆电信组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "fetch-fail",
+      "entries": 0,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.0,
+      "note": "https://fastly.jsdelivr.net/gh/imDazui/Tvlist-awesome-m3u-m3",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/1300个直播源全部有效【全部4k老电脑别用】.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "fetch-fail",
+      "entries": 0,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.0,
+      "note": "https://fastly.jsdelivr.net/gh/imDazui/Tvlist-awesome-m3u-m3",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/45个影视剧场全部流畅.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "fetch-fail",
+      "entries": 0,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.0,
+      "note": "https://fastly.jsdelivr.net/gh/imDazui/Tvlist-awesome-m3u-m3",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/宁夏电信组播.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "fetch-fail",
+      "entries": 0,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.0,
+      "note": "https://fastly.jsdelivr.net/gh/imDazui/Tvlist-awesome-m3u-m3",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/3100个全部有效.m3u",
+      "kind": "m3u",
+      "stars": 30572,
+      "repos": [
+        "imDazui/Tvlist-awesome-m3u-m3u8"
+      ],
+      "status": "fetch-fail",
+      "entries": 0,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.0,
+      "note": "https://fastly.jsdelivr.net/gh/imDazui/Tvlist-awesome-m3u-m3",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/guot55/YGBH/main/vip2.json",
+      "kind": "tvbox",
+      "stars": 30417,
+      "repos": [
+        "youhunwl/TVAPP"
+      ],
+      "status": "invalid-json",
+      "entries": 0,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.0,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json",
+      "kind": "tvbox",
+      "stars": 30417,
+      "repos": [
+        "youhunwl/TVAPP"
+      ],
+      "status": "invalid-json",
+      "entries": 0,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.0,
+      "note": "",
+      "dup_of_pool": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u",
+      "kind": "m3u",
+      "stars": 30417,
+      "repos": [
+        "youhunwl/TVAPP"
+      ],
+      "status": "fetch-fail",
+      "entries": 0,
+      "alive": 0,
+      "probed": 0,
+      "score": 0.0,
+      "note": "https://fastly.jsdelivr.net/gh/Free-TV/IPTV@master/playlist.",
+      "dup_of_pool": false
+    }
+  ]
+}

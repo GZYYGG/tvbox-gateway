@@ -29,7 +29,7 @@ from verify_dist import http_get, parse_first_play
 SPEED_FAST = 300      # KB/s
 SPEED_MIN = 100       # KB/s，低于此不进 fast 版
 PIECE_LIMIT = 1 * 1024 * 1024       # 分片最多下载 1MB
-MAX_LIVE_GROUPS = 400               # 直播组测速上限（控制时长）
+MAX_LIVE_GROUPS = 0                 # 0 = 全量测速（1270+ 组）；>0 时只测前 N 组
 M3U_LIST_LIMIT = 256 * 1024         # 直播列表文件下载上限
 
 
@@ -146,6 +146,7 @@ def main() -> int:
     ap = argparse.ArgumentParser(description="分片测速")
     ap.add_argument("--timeout", type=float, default=8.0)
     ap.add_argument("--concurrency", type=int, default=8)
+    ap.add_argument("--max-live-groups", type=int, default=0, help="0=全量直播组测速")
     ap.add_argument("--report", default="dist/verify_report.json")
     ap.add_argument("--verified", default="dist/tvbox-verified.json")
     ap.add_argument("--live", default="dist/live.json")
@@ -180,7 +181,7 @@ def main() -> int:
 
     # ---------- 直播 ----------
     lives = json.load(open(args.live, encoding="utf-8"))["lives"]
-    sample = lives[:MAX_LIVE_GROUPS]
+    sample = lives[:args.max_live_groups] if args.max_live_groups > 0 else lives
     print(f"   待测直播组 {len(sample)}/{len(lives)}")
     live_results = []
     with cf.ThreadPoolExecutor(max_workers=args.concurrency) as ex:

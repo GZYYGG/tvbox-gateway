@@ -84,6 +84,63 @@
       "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/hebijunge/tvbox-config/main/exports/deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059"
     },
     {
+      "key": "天涯",
+      "name": "天涯",
+      "type": 1,
+      "api": "https://ty.tyyszy5.com/api.php/provide/vod/?ac=list",
+      "searchable": 0,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "综合-采集站",
+      "_health": "ok",
+      "_checked_at": "2026-10-02T03:14:24",
+      "_latency_ms": 468,
+      "_level": "L3",
+      "_source": null,
+      "_type": "综合-采集站",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/hebijunge/tvbox-config/main/exports/deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059"
+    },
+    {
+      "key": "cms_天涯备用",
+      "name": "天涯备用",
+      "type": 1,
+      "api": "https://tyyszyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1,
+      "categories": [
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "恐怖片",
+        "剧情片",
+        "战争片",
+        "纪录片",
+        "国产剧",
+        "港台剧",
+        "台湾剧",
+        "韩国剧",
+        "日本剧",
+        "欧美剧",
+        "大陆综艺",
+        "日韩综艺",
+        "国产动漫",
+        "日韩动漫",
+        "动画片",
+        "伦理"
+      ],
+      "group": "综合-采集站",
+      "_health": "unknown",
+      "_checked_at": "2026-10-06T04:40:42",
+      "_latency_ms": null,
+      "_level": null,
+      "_source": null,
+      "_type": "综合-采集站",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/hebijunge/tvbox-config/main/exports/deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059"
+    },
+    {
       "key": "csp_KungFu404",
       "name": "🔥┃设置Token",
       "type": 3,
@@ -3049,12 +3106,6 @@
       "playerType": ""
     },
     {
-      "name": "🎬 欧洲 (HBO/Cinemax/AMC)",
-      "type": 0,
-      "url": "https://zoe.im/tvbox/shared/lives/CZ-SK.m3u",
-      "playerType": ""
-    },
-    {
       "name": "直播电视IPV4",
       "type": 0,
       "url": "https://live.zbds.top/tv/iptv4.txt",
@@ -3079,21 +3130,9 @@
       "playerType": ""
     },
     {
-      "name": "👖裤佬抖音直播",
-      "type": 0,
-      "url": "https://douyin.445569.xyz/live.m3u",
-      "playerType": ""
-    },
-    {
       "name": "👖裤佬Twitch直播",
       "type": 0,
       "url": "https://twitch.445569.xyz/live.m3u",
-      "playerType": ""
-    },
-    {
-      "name": "☁云霄抖音直播",
-      "type": 0,
-      "url": "https://douyin.445569.xyz/live.m3u",
       "playerType": ""
     },
     {
@@ -3109,15 +3148,207 @@
       "playerType": ""
     },
     {
+      "name": "Git组转单",
+      "type": 0,
+      "url": "https://gh-proxy.org/https://github.com/q1017673817/iptvz/blob/main/zubo_all.txt",
+      "playerType": ""
+    },
+    {
       "name": "ZBDS",
       "type": 0,
       "url": "https://live.zbds.top/tv/iptv4.txt",
       "playerType": ""
     },
     {
+      "name": "电S家",
+      "type": 0,
+      "url": "https://dsj-1312694395.cos.ap-guangzhou.myqcloud.com/dsj10.1.txt",
+      "playerType": ""
+    },
+    {
       "name": "🐬twitch",
       "type": 0,
       "url": "https://twitch.445569.xyz/live.m3u",
+      "playerType": ""
+    },
+    {
+      "name": "电视家",
+      "type": 0,
+      "url": "https://gh-proxy.org/https://github.com/bang359/dsj/raw/main/dsjcs.txt",
+      "playerType": ""
+    },
+    {
+      "name": "精选•全频道",
+      "type": 0,
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/curated_all.m3u",
+      "playerType": ""
+    },
+    {
+      "name": "精选•IPv4",
+      "type": 0,
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/curated_ipv4.m3u",
+      "playerType": ""
+    },
+    {
+      "name": "直播·IPv4",
+      "type": 0,
+      "url": "https://live.zbds.top/tv/iptv4.txt",
+      "playerType": ""
+    },
+    {
+      "name": "📺EasyTV ┃ 熵侦卫视",
+      "type": 0,
+      "url": "https://easyzz.dpdns.org/api/tv.png",
+      "playerType": ""
+    },
+    {
+      "name": "IPTV4聚合",
+      "type": 0,
+      "url": "https://live.zbds.top/tv/iptv4.m3u",
+      "playerType": ""
+    },
+    {
+      "name": "意大利台",
+      "type": 0,
+      "url": "https://iptv-org.github.io/iptv/countries/it.m3u",
+      "playerType": ""
+    },
+    {
+      "name": "欧洲综合",
+      "type": 0,
+      "url": "https://iptv-org.github.io/iptv/regions/eur.m3u",
+      "playerType": ""
+    },
+    {
+      "name": "我的直播",
+      "type": 0,
+      "url": "https://gitee.com/IptvIptv/Iptv/raw/master/bbxx365_hotel.m3u",
+      "playerType": ""
+    },
+    {
+      "name": "CGTN",
+      "type": 0,
+      "url": "https://0472.org/hls/cgtn.m3u8",
+      "playerType": ""
+    },
+    {
+      "name": "CGTN西语",
+      "type": 0,
+      "url": "https://0472.org/hls/cgtnx.m3u8",
+      "playerType": ""
+    },
+    {
+      "name": "CGTN阿语",
+      "type": 0,
+      "url": "https://0472.org/hls/cgtna.m3u8",
+      "playerType": ""
+    },
+    {
+      "name": "南宁影视娱乐",
+      "type": 0,
+      "url": "http://hls.nntv.cn/nnlive/YSYL_244.m3u8",
+      "playerType": ""
+    },
+    {
+      "name": "亳州农村",
+      "type": 0,
+      "url": "http://zbbf2.ahbztv.com/live/418.m3u8",
+      "playerType": ""
+    },
+    {
+      "name": "亳州农村",
+      "type": 0,
+      "url": "http://zbbf2.ahbztv.com/live/418.m3u8?zanhd",
+      "playerType": ""
+    },
+    {
+      "name": "张掖新闻综合",
+      "type": 0,
+      "url": "https://play.kankanlive.com/live/1720583434627241.m3u8",
+      "playerType": ""
+    },
+    {
+      "name": "白银综合",
+      "type": 0,
+      "url": "http://play.kankanlive.com/live/1720408089419110.m3u8",
+      "playerType": ""
+    },
+    {
+      "name": "祁门综合",
+      "type": 0,
+      "url": "http://zbbf2.ahbztv.com/live/416.m3u8?zanhd",
+      "playerType": ""
+    },
+    {
+      "name": "CGTN纪录",
+      "type": 0,
+      "url": "https://0472.org/hls/cgtnd.m3u8",
+      "playerType": ""
+    },
+    {
+      "name": "🌍美国频道",
+      "type": 0,
+      "url": "https://fastly.jsdelivr.net/gh/fswws/tvbox-source@main/live/oversea_2.m3u",
+      "playerType": ""
+    },
+    {
+      "name": "北京新闻",
+      "type": 0,
+      "url": "https://satellitepull.cnr.cn/live/wxbjxwgb/playlist.m3u8",
+      "playerType": ""
+    },
+    {
+      "name": "上海第一财经",
+      "type": 0,
+      "url": "https://satellitepull.cnr.cn/live/wx32dycjgb/playlist.m3u8",
+      "playerType": ""
+    },
+    {
+      "name": "第一财经",
+      "type": 0,
+      "url": "http://satellitepull.cnr.cn/live/wx32dycjgb/playlist.m3u8",
+      "playerType": ""
+    },
+    {
+      "name": "都市剧场",
+      "type": 0,
+      "url": "https://satellitepull.cnr.cn/live/wxcqxwgb/playlist.m3u8",
+      "playerType": ""
+    },
+    {
+      "name": "福建新闻",
+      "type": 0,
+      "url": "http://satellitepull.cnr.cn/live/wx32fjxwgb/playlist.m3u8",
+      "playerType": ""
+    },
+    {
+      "name": "福建经济",
+      "type": 0,
+      "url": "http://satellitepull.cnr.cn/live/wx32fjdnjjgb/playlist.m3u8",
+      "playerType": ""
+    },
+    {
+      "name": "甘肃经济",
+      "type": 0,
+      "url": "https://satellitepull.cnr.cn/live/wxgshhzs/playlist.m3u8",
+      "playerType": ""
+    },
+    {
+      "name": "甘肃都市",
+      "type": 0,
+      "url": "https://satellitepull.cnr.cn/live/wxgsdstb/playlist.m3u8",
+      "playerType": ""
+    },
+    {
+      "name": "吉林乡村",
+      "type": 0,
+      "url": "https://satellitepull.cnr.cn/live/wxjlxcgb/playlist.m3u8",
+      "playerType": ""
+    },
+    {
+      "name": "音乐现场",
+      "type": 0,
+      "url": "https://satellitepull.cnr.cn/live/wx32nmgyygb/playlist.m3u8",
       "playerType": ""
     }
   ],
