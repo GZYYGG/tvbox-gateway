@@ -151,6 +151,7 @@ class Settings:
     min_tvbox_sites: int = 3
     min_live_entries: int = 5
     epg_url: str = ""
+    wallpaper: str = ""          # 首页背景壁纸 URL（FongMi 读配置顶层 wallpaper 字段）
 
 
 # ----------------------------- 解析器 -----------------------------
@@ -598,6 +599,8 @@ def write_outputs(out_dir: Path, sites: list[dict], parses: list[dict], lives: l
         "lives": lives,
         "flags": ["youku", "qq", "iqiyi", "qiyi", "letv", "sohu", "tudou", "pptv", "mgtv", "wasu", "bilibili"],
     }
+    if settings.wallpaper:
+        tvbox["wallpaper"] = settings.wallpaper
     files = {
         "tvbox.json": json.dumps(tvbox, ensure_ascii=False, indent=1),
         "live.json": json.dumps({"lives": lives}, ensure_ascii=False, indent=1),

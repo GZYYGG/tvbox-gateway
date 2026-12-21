@@ -203,6 +203,8 @@ def main() -> int:
     fast_lives = [g for g in lives if str(g.get("url", "")) in live_keep]
     fast_doc = {"sites": fast_sites, "parses": verified.get("parses", []),
                 "lives": fast_lives, "flags": verified.get("flags", [])}
+    if verified.get("wallpaper"):
+        fast_doc["wallpaper"] = verified["wallpaper"]
 
     (out / "tvbox-fast.json").write_text(json.dumps(fast_doc, ensure_ascii=False, indent=2), encoding="utf-8")
     (out / "speed_report.json").write_text(json.dumps({

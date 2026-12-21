@@ -20,6 +20,7 @@ settings:
   min_tvbox_sites: 3         # 配置源被视为有效的站点数下限
   min_live_entries: 5        # 直播列表被视为有效的频道数下限
   epg_url: "https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/e.xml"  # XMLTV EPG（直链被墙/污染，走镜像；已实测 200 + 2344 programme）
+  wallpaper: "https://gzyygg.github.io/tvbox-gateway/assets/brand-wallpaper.png"   # 首页壁纸（方案B 品牌图，#0B1428 底 + 琥珀金）
 
 sources:
   # ---------- 点播：聚合 + 自动验活（首选） ----------
