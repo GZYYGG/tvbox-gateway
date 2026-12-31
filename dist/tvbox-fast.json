@@ -17,66 +17,248 @@
       "jar": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/exports/deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059"
     },
     {
-      "key": "大众-2",
-      "name": "大众",
-      "type": 1,
-      "api": "https://cdn.dzzyapi.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
+      "search": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "group": "综合-采集站",
-      "_health": "ok",
-      "_checked_at": "2026-10-12T00:17:29",
-      "_latency_ms": 636,
-      "_level": "L3",
-      "_source": null,
-      "_type": "综合-采集站",
-      "jar": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/exports/deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059"
-    },
-    {
-      "key": "didizy.com",
-      "name": "♥滴滴(直连)",
+      "api": "https://360zyzz.com/api.php/provide/vod",
+      "key": "360-4",
       "type": 1,
-      "api": "https://api.ddapi.cc/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "filterable": 1,
+      "name": "[137ms|zy] 🍏360",
       "group": "综合-采集站",
       "_health": "ok",
       "_checked_at": "2026-12-09T04:13:43",
-      "_latency_ms": 758,
+      "_latency_ms": 709,
       "_level": "L3",
       "_source": null,
       "_type": "综合-采集站",
       "jar": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/exports/deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059"
     },
     {
-      "key": "heiheizy",
-      "name": "💞嘿嘿资源💞",
+      "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+      "key": "77791ef659e8282af587e24e7b0c18a5",
+      "name": "33-墨斗",
       "type": 1,
-      "api": "https://api.heiapi.cc/api.php/provide/vod/",
+      "group": "综合-采集站",
+      "searchable": 1,
+      "_health": "ok",
+      "_checked_at": "2026-12-09T04:13:43",
+      "_latency_ms": 17551,
+      "_level": "L3",
+      "_source": null,
+      "_type": "综合-采集站",
+      "jar": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/exports/deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059"
+    },
+    {
+      "searchable": 1,
+      "search": 1,
       "quickSearch": 1,
-      "searchable": 1,
-      "filterable": 0,
+      "api": "https://api.ddapi.cc/api.php/provide/vod/at/json",
+      "key": "滴滴-2",
+      "type": 1,
+      "name": "[137ms|zy] 🍊滴滴",
       "group": "综合-采集站",
       "_health": "ok",
-      "_checked_at": "2026-12-10T08:19:36",
-      "_latency_ms": 1341,
+      "_checked_at": "2026-12-08T13:03:31",
+      "_latency_ms": 979,
       "_level": "L3",
       "_source": null,
       "_type": "综合-采集站",
       "jar": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/exports/deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059"
     },
     {
-      "api": "https://360zy.tv/api.php/provide/vod/",
-      "key": "e5df2aa0492ba0d57b047c1cdf009001",
-      "name": "66-360*",
-      "quickSearch": 0,
-      "searchable": 1,
+      "key": "zy_lziapi",
+      "name": "速优",
       "type": 1,
+      "api": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8/?ac=list",
+      "searchable": 1,
+      "playUrl": "",
+      "quickSearch": 1,
+      "categories": [
+        "国产剧",
+        "韩国剧",
+        "香港剧",
+        "台湾剧",
+        "欧美剧",
+        "电影",
+        "连续剧",
+        "综艺",
+        "动漫",
+        "动作片",
+        "科幻片",
+        "战争片",
+        "奇幻片",
+        "喜剧片",
+        "爱情片",
+        "恐怖片",
+        "犯罪片",
+        "悬疑片",
+        "惊悚片",
+        "剧情片",
+        "冒险片",
+        "记录片"
+      ],
       "group": "综合-采集站",
       "_health": "ok",
-      "_checked_at": "2026-12-29T14:21:06",
-      "_latency_ms": 597,
+      "_checked_at": "2026-09-30T01:53:05",
+      "_latency_ms": 1198,
+      "_level": "L3",
+      "_source": null,
+      "_type": "综合-采集站",
+      "jar": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/exports/deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059"
+    },
+    {
+      "key": "zy360",
+      "name": "360资源",
+      "type": 1,
+      "api": "https://360zy.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [
+        "短剧",
+        "国产剧",
+        "动作片",
+        "喜剧片",
+        "科幻片",
+        "爱情片",
+        "纪录片",
+        "动画片",
+        "欧美剧",
+        "香港剧"
+      ],
+      "group": "综合-采集站",
+      "_health": "ok",
+      "_checked_at": "2026-12-09T04:13:43",
+      "_latency_ms": 672,
+      "_level": "L3",
+      "_source": null,
+      "_type": "综合-采集站",
+      "jar": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/exports/deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059"
+    },
+    {
+      "key": "360资源",
+      "name": "🍀｜360｜采集",
+      "type": 1,
+      "api": "https://360zy.com/api.php/seaxml/vod/",
+      "searchable": 1,
+      "changeable": 0,
+      "categories": [
+        "国产动漫",
+        "日韩动漫",
+        "国产剧",
+        "韩国剧",
+        "日本剧",
+        "电影片",
+        "连续剧",
+        "综艺片",
+        "动漫片",
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "恐怖片",
+        "剧情片",
+        "战争片",
+        "香港剧",
+        "欧美剧",
+        "记录片",
+        "台湾剧",
+        "海外剧",
+        "泰国剧",
+        "大陆综艺",
+        "港台综艺",
+        "日韩综艺",
+        "欧美综艺",
+        "欧美动漫",
+        "港台动漫",
+        "海外动漫"
+      ],
+      "group": "综合-采集站",
+      "_health": "ok",
+      "_checked_at": "2026-12-09T04:13:43",
+      "_latency_ms": 598,
+      "_level": "L3",
+      "_source": null,
+      "_type": "综合-采集站",
+      "jar": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/exports/deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059"
+    },
+    {
+      "key": "360zy",
+      "name": "☀三六🔹秒播",
+      "type": 1,
+      "api": "https://360zy.com/api.php/provide/vod?",
+      "searchable": 1,
+      "changeable": 1,
+      "categories": [
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "恐怖片",
+        "剧情片",
+        "战争片",
+        "古装片",
+        "悬疑片",
+        "犯罪片",
+        "灾难片",
+        "国产剧",
+        "香港剧",
+        "韩国剧",
+        "欧美剧",
+        "台湾剧",
+        "日本剧",
+        "海外剧",
+        "泰国剧",
+        "大陆综艺",
+        "港台综艺",
+        "日韩综艺",
+        "欧美综艺",
+        "国产动漫",
+        "欧美动漫",
+        "日韩动漫",
+        "现代都市",
+        "脑洞悬疑",
+        "年代穿越",
+        "古装仙侠",
+        "女频恋爱",
+        "成长逆袭",
+        "反转爽剧"
+      ],
+      "group": "综合-采集站",
+      "_health": "ok",
+      "_checked_at": "2026-12-09T04:13:43",
+      "_latency_ms": 667,
+      "_level": "L3",
+      "_source": null,
+      "_type": "综合-采集站",
+      "jar": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/exports/deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059"
+    },
+    {
+      "key": "iQIYI采集网",
+      "name": "iQIYI｜采集",
+      "type": 1,
+      "api": "https://www.iqiyizyapi.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "group": "综合-采集站",
+      "_health": "ok",
+      "_checked_at": "2026-12-09T04:13:43",
+      "_latency_ms": 1032,
+      "_level": "L3",
+      "_source": null,
+      "_type": "综合-采集站",
+      "jar": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/exports/deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059"
+    },
+    {
+      "key": "cj_采集",
+      "name": "🧞旺旺",
+      "type": 1,
+      "api": "https://api.wsyzy.net/api.php/provide/vod",
+      "group": "综合-采集站",
+      "searchable": 0,
+      "_health": "ok",
+      "_checked_at": "2026-12-23T23:49:04",
+      "_latency_ms": 707,
       "_level": "L3",
       "_source": null,
       "_type": "综合-采集站",
@@ -115,15 +297,17 @@
       "jar": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/exports/deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059"
     },
     {
-      "key": "cj_采集",
-      "name": "🧞旺旺",
+      "key": "iqiyi",
+      "name": "iqiyi资源",
+      "api": "https://www.iqiyizyapi.com/api.php/provide/vod",
       "type": 1,
-      "api": "https://api.wsyzy.net/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
       "group": "综合-采集站",
-      "searchable": 0,
       "_health": "ok",
-      "_checked_at": "2026-12-23T23:49:04",
-      "_latency_ms": 707,
+      "_checked_at": "2026-12-09T04:13:43",
+      "_latency_ms": 877,
       "_level": "L3",
       "_source": null,
       "_type": "综合-采集站",
@@ -153,23 +337,6 @@
       "_health": "ok",
       "_checked_at": "2026-09-29T00:40:11",
       "_latency_ms": 988,
-      "_level": "L3",
-      "_source": null,
-      "_type": "综合-采集站",
-      "jar": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/exports/deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059"
-    },
-    {
-      "key": "155",
-      "name": "155",
-      "api": "https://155api.com/api.php/provide/vod",
-      "type": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "group": "综合-采集站",
-      "_health": "ok",
-      "_checked_at": "2026-09-29T00:40:11",
-      "_latency_ms": 25,
       "_level": "L3",
       "_source": null,
       "_type": "综合-采集站",
@@ -266,6 +433,23 @@
       "searchable": 1,
       "search": 1,
       "quickSearch": 1,
+      "api": "https://xingba222.com/api.php/provide/vod",
+      "key": "杏吧",
+      "type": 1,
+      "name": "[137ms|zy] 🍊杏吧",
+      "group": "综合-采集站",
+      "_health": "ok",
+      "_checked_at": "2026-09-28T02:06:31",
+      "_latency_ms": 538,
+      "_level": "L3",
+      "_source": null,
+      "_type": "综合-采集站",
+      "jar": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/exports/deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059"
+    },
+    {
+      "searchable": 1,
+      "search": 1,
+      "quickSearch": 1,
       "api": "https://www.jingpinx.com//api.php/provide/vod/",
       "key": "精品",
       "type": 1,
@@ -331,44 +515,26 @@
       "jar": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/exports/deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059"
     },
     {
-      "name": "apilj辣椒资源",
-      "key": "11辣椒资源",
+      "key": "聚合CMS",
+      "name": "👭聚合👭",
       "type": 1,
-      "api": "https://apilj.com/api.php/provide/vod/at/json/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
+      "api": "http://150.109.94.44:1112/api.php/provide/vod/",
+      "changeable": 1,
       "group": "综合-采集站",
-      "_health": "ok",
-      "_checked_at": "2026-09-28T02:06:31",
-      "_latency_ms": 96,
-      "_level": "L3",
+      "searchable": 1,
+      "_health": "degraded",
+      "_checked_at": "2026-10-02T03:14:24",
+      "_latency_ms": 518,
+      "_level": "L2",
       "_source": null,
       "_type": "综合-采集站",
       "jar": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/exports/deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059"
     },
     {
-      "name": "ckzyCK资源",
-      "key": "11CK2",
+      "key": "mdzy",
+      "name": "魔都资源",
       "type": 1,
-      "api": "https://ckzy.me/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "group": "综合-采集站",
-      "_health": "healthy",
-      "_checked_at": "2026-09-29T01:56:22",
-      "_latency_ms": 430,
-      "_level": "L3",
-      "_source": null,
-      "_type": "综合-采集站",
-      "jar": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/exports/deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059"
-    },
-    {
-      "key": "ikun-3",
-      "name": "iKun资源",
-      "type": 1,
-      "api": "https://ikunzyapi.com/api.php/provide/vod/?ac=list",
+      "api": "https://www.mdzyapi.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -385,26 +551,10 @@
         "香港剧"
       ],
       "group": "综合-采集站",
-      "_health": "healthy",
-      "_checked_at": "2026-09-28T02:06:31",
-      "_latency_ms": 120,
-      "_level": "L3",
-      "_source": null,
-      "_type": "综合-采集站",
-      "jar": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/exports/deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059"
-    },
-    {
-      "key": "155zy.com",
-      "name": "♥155(直连)",
-      "type": 1,
-      "api": "https://155api.com/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "filterable": 1,
-      "group": "综合-采集站",
-      "_health": "healthy",
-      "_checked_at": "2026-09-29T01:56:22",
-      "_latency_ms": 842,
-      "_level": "L3",
+      "_health": "degraded",
+      "_checked_at": "2026-12-10T08:19:36",
+      "_latency_ms": 9004,
+      "_level": "L2",
       "_source": null,
       "_type": "综合-采集站",
       "jar": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/exports/deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059"
@@ -427,16 +577,16 @@
       "jar": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/exports/deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059"
     },
     {
-      "key": "cdn_dzzyapi_com",
-      "name": "大众资源采集接口",
+      "key": "pocket_05eb93ecfd5c1f57",
+      "name": "金鹰采集",
       "type": 1,
-      "api": "https://cdn.dzzyapi.com/api.php/provide/vod",
+      "api": "http://jyzyapi.com/provide/vod/from/jinyingm3u8/at/json",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
+      "filterable": 0,
       "group": "综合-采集站",
       "_health": "unknown",
-      "_checked_at": "2026-12-10T08:19:36",
+      "_checked_at": "2026-12-14T08:41:09",
       "_latency_ms": null,
       "_level": null,
       "_source": null,
@@ -680,6 +830,16 @@
       "name": "-云解析-",
       "type": 0,
       "url": "https://jx.yparse.com/index.php?url=",
+      "ext": {
+        "header": {
+          "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
+        }
+      }
+    },
+    {
+      "name": "-剖云-",
+      "type": 0,
+      "url": "https://www.kkvip2022.com/vip/jiexi1/?url=",
       "ext": {
         "header": {
           "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
@@ -1274,11 +1434,6 @@
       "name": "大厂",
       "type": 0,
       "url": "https://t2.qlplayer.cyou/player/analysis.php?v="
-    },
-    {
-      "name": "剖云",
-      "type": 0,
-      "url": "https://www.pouyun.com/?url="
     },
     {
       "name": "☑快速直解",
@@ -2134,6 +2289,11 @@
       }
     },
     {
+      "name": "思古3",
+      "type": 0,
+      "url": "https://jsap.attakids.com/?url="
+    },
+    {
       "name": "牛牛",
       "type": 1,
       "url": "https://jiexi.niuniuzy.org/m3u8/?url="
@@ -2312,6 +2472,43 @@
       "type": 1
     },
     {
+      "name": "tkys",
+      "type": 1,
+      "url": "https://rx.bt5v.com/json/jsonindex.php/?url=",
+      "ext": {
+        "flag": [
+          "qq",
+          "腾讯",
+          "qiyi",
+          "爱奇艺",
+          "奇艺",
+          "youku",
+          "优酷",
+          "sohu",
+          "搜狐",
+          "letv",
+          "乐视",
+          "mgtv",
+          "芒果",
+          "rx",
+          "ltnb",
+          "bilibili",
+          "1905",
+          "xigua"
+        ]
+      }
+    },
+    {
+      "name": "2-小猫咪",
+      "type": 0,
+      "url": "http://player.xmmi.xyz/player/?url="
+    },
+    {
+      "name": "ğŸ’‹Soä¸¶",
+      "type": 0,
+      "url": "https://tljiaqing.nde.tw/m3u8/?url="
+    },
+    {
       "name": "精选1",
       "type": 0,
       "url": "https://svip.ikumiao.icu/dm/?uid=4292751&key=dikpqruyBHLNQW0346&url=",
@@ -2356,9 +2553,45 @@
       }
     },
     {
-      "name": "-听乐-",
+      "name": "fy-ns4k",
       "type": 0,
-      "url": "https://jx.dj6u.com/?url="
+      "url": "https://jx.lxyy.club/index.php?url="
+    },
+    {
+      "name": "API_LX",
+      "type": 0,
+      "url": "https://jx1.lxyy.club/index.php?url="
+    },
+    {
+      "name": "片库",
+      "type": 0,
+      "url": "https://kk123.seesee.sbs/player/?url="
+    },
+    {
+      "name": "主解析",
+      "type": 0,
+      "url": "https://kalbim.xatut.top/kalbim2025/781718/play/video_player.php?url=",
+      "ext": {
+        "flag": [
+          "qq",
+          "腾讯",
+          "qiyi",
+          "爱奇艺",
+          "奇艺",
+          "youku",
+          "优酷",
+          "mgtv",
+          "芒果",
+          "letv",
+          "乐视",
+          "pptv",
+          "PPTV",
+          "sohu",
+          "bilibili",
+          "哔哩哔哩",
+          "哔哩"
+        ]
+      }
     },
     {
       "name": "LTRX",
@@ -2403,175 +2636,73 @@
       }
     },
     {
-      "name": "GGTV2",
+      "name": "Yoyo1",
       "type": 1,
-      "url": "https://play.fuqizhishi.com/jx/API.php?appkey=xiaobai888&url="
+      "url": "https://json.legendwhb.cn/json.php/?url="
     },
     {
-      "name": "思古",
+      "name": "优视影视",
       "type": 1,
-      "url": "https://jsap.attakids.com/?url=",
+      "url": "http://ccc.ysys.asia/jx/?id=2&url="
+    },
+    {
+      "name": "极客",
+      "type": 1,
+      "url": "https://sbsb.i8k.cc/?url="
+    },
+    {
+      "name": "遗忘影视",
+      "type": 1,
+      "url": "http://gq.bywdtk.cn/?url="
+    },
+    {
+      "name": "五",
+      "type": 1,
+      "url": "http://xhww.fun/jx.php?id=1&url=",
       "ext": {
         "flag": [
-          "qq",
-          "腾讯",
-          "qiyi",
-          "iqiyi",
           "爱奇艺",
           "奇艺",
+          "qq",
+          "腾讯",
           "youku",
           "优酷",
-          "mgtv",
-          "芒果",
-          "letv",
-          "乐视",
           "pptv",
           "PPTV",
-          "sohu",
+          "letv",
+          "乐视",
+          "leshi",
           "bilibili",
           "哔哩哔哩",
-          "哔哩"
-        ]
+          "哔哩",
+          "mgtv",
+          "芒果",
+          "芒果"
+        ],
+        "header": {
+          "User-Agent": "okhttp/4.1.0"
+        }
       }
     },
     {
-      "name": "ccyjjd",
+      "name": "官方",
       "type": 1,
-      "url": "https://ckmov.ccyjjd.com/ckmov/?url=",
-      "ext": {
-        "flag": [
-          "qq",
-          "腾讯",
-          "qiyi",
-          "iqiyi",
-          "爱奇艺",
-          "奇艺",
-          "youku",
-          "优酷",
-          "mgtv",
-          "芒果",
-          "letv",
-          "乐视",
-          "pptv",
-          "PPTV",
-          "sohu",
-          "bilibili",
-          "哔哩哔哩",
-          "哔哩"
-        ]
-      }
-    },
-    {
-      "name": "诺诺",
-      "type": 1,
-      "url": "https://www.ckmov.com/?url=",
-      "ext": {
-        "flag": [
-          "qq",
-          "腾讯",
-          "qiyi",
-          "iqiyi",
-          "爱奇艺",
-          "奇艺",
-          "youku",
-          "优酷",
-          "mgtv",
-          "芒果",
-          "letv",
-          "乐视",
-          "pptv",
-          "PPTV",
-          "sohu",
-          "bilibili",
-          "哔哩哔哩",
-          "哔哩"
-        ]
-      }
-    },
-    {
-      "name": "MAO",
-      "type": 1,
-      "url": "https://www.mtosz.com/m3u8.php?url=",
-      "ext": {
-        "flag": [
-          "qq",
-          "腾讯",
-          "qiyi",
-          "iqiyi",
-          "爱奇艺",
-          "奇艺",
-          "youku",
-          "优酷",
-          "mgtv",
-          "芒果",
-          "letv",
-          "乐视",
-          "pptv",
-          "PPTV",
-          "sohu",
-          "bilibili",
-          "哔哩哔哩",
-          "哔哩"
-        ]
-      }
-    },
-    {
-      "name": "江湖",
-      "type": 1,
-      "url": "https://api.jhdyw.vip/?url=",
-      "ext": {
-        "flag": [
-          "qq",
-          "腾讯",
-          "qiyi",
-          "iqiyi",
-          "爱奇艺",
-          "奇艺",
-          "youku",
-          "优酷",
-          "mgtv",
-          "芒果",
-          "letv",
-          "乐视",
-          "pptv",
-          "PPTV",
-          "sohu",
-          "bilibili",
-          "哔哩哔哩",
-          "哔哩"
-        ]
-      }
-    },
-    {
-      "name": "主解析",
-      "type": 0,
-      "url": "https://kalbim.xatut.top/kalbim2025/781718/play/video_player.php?url=",
-      "ext": {
-        "flag": [
-          "qq",
-          "腾讯",
-          "qiyi",
-          "爱奇艺",
-          "奇艺",
-          "youku",
-          "优酷",
-          "mgtv",
-          "芒果",
-          "letv",
-          "乐视",
-          "pptv",
-          "PPTV",
-          "sohu",
-          "bilibili",
-          "哔哩哔哩",
-          "哔哩"
-        ]
-      }
+      "url": "https://google.com/api/?url="
     },
     {
       "name": "聚合",
       "type": 3,
       "url": "Web"
+    },
+    {
+      "name": "诺讯",
+      "type": 0,
+      "url": "https://www.nxflv.com/?url=",
+      "ext": {
+        "header": {
+          "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
+        }
+      }
     },
     {
       "name": "红茶",
@@ -2604,16 +2735,6 @@
       }
     },
     {
-      "name": "盘古",
-      "type": 0,
-      "url": "https://www.playm3u8.cn/jiexi.php?url=",
-      "ext": {
-        "header": {
-          "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
-        }
-      }
-    },
-    {
       "name": "8090",
       "type": 0,
       "url": "https://www.8090g.cn/?url=",
@@ -2634,9 +2755,19 @@
       }
     },
     {
-      "name": "XY",
+      "name": "ikun",
       "type": 0,
-      "url": "https://jx.xyflv.cc/?url=",
+      "url": "https://jx.hls.one/?url=",
+      "ext": {
+        "header": {
+          "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
+        }
+      }
+    },
+    {
+      "name": "盘古",
+      "type": 0,
+      "url": "https://www.playm3u8.cn/jiexi.php?url=",
       "ext": {
         "header": {
           "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
@@ -2993,9 +3124,9 @@
       "playerType": ""
     },
     {
-      "name": "🌍 全球直播",
+      "name": "🇨🇳 央视卫视地方 (vbskycn)",
       "type": 0,
-      "url": "https://zoe.im/tvbox/shared/lives/Global.m3u",
+      "url": "https://zoe.im/tvbox/shared/lives/vbskycn-iptv4.m3u",
       "playerType": ""
     },
     {
@@ -3047,6 +3178,12 @@
       "playerType": ""
     },
     {
+      "name": "📺简单TV(EXO)",
+      "type": 0,
+      "url": "http://iptv.ruyitv.cc/m3u/tv.txt",
+      "playerType": ""
+    },
+    {
       "name": "Git组转单",
       "type": 0,
       "url": "https://gh-proxy.org/https://github.com/q1017673817/iptvz/blob/main/zubo_all.txt",
@@ -3056,6 +3193,12 @@
       "name": "ZBDS",
       "type": 0,
       "url": "https://live.zbds.top/tv/iptv4.txt",
+      "playerType": ""
+    },
+    {
+      "name": "简单TV",
+      "type": 0,
+      "url": "http://iptv.ruyitv.cc/m3u/tv.txt",
       "playerType": ""
     },
     {
@@ -3077,15 +3220,15 @@
       "playerType": ""
     },
     {
-      "name": "🐬twitch",
+      "name": "线路1",
       "type": 0,
-      "url": "https://twitch.445569.xyz/live.m3u",
+      "url": "http://iptv.ruyitv.cc/m3u/tv.txt",
       "playerType": ""
     },
     {
-      "name": "我的去重直播源",
+      "name": "🐬twitch",
       "type": 0,
-      "url": "https://liuxinglangya.github.io/my-tvbox/live.txt",
+      "url": "https://twitch.445569.xyz/live.m3u",
       "playerType": ""
     },
     {
@@ -3113,33 +3256,9 @@
       "playerType": ""
     },
     {
-      "name": "台灣 公開直播",
+      "name": "🫘抖音直播(实时热门)",
       "type": 0,
-      "url": "https://iptv-org.github.io/iptv/countries/tw.m3u",
-      "playerType": ""
-    },
-    {
-      "name": "中國大陸 公開直播",
-      "type": 0,
-      "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
-      "playerType": ""
-    },
-    {
-      "name": "日本 公開直播",
-      "type": 0,
-      "url": "https://iptv-org.github.io/iptv/countries/jp.m3u",
-      "playerType": ""
-    },
-    {
-      "name": "韓國 公開直播",
-      "type": 0,
-      "url": "https://iptv-org.github.io/iptv/countries/kr.m3u",
-      "playerType": ""
-    },
-    {
-      "name": "英國 公開直播",
-      "type": 0,
-      "url": "https://iptv-org.github.io/iptv/countries/uk.m3u",
+      "url": "https://cf.ddngo.space/dylive.m3u",
       "playerType": ""
     },
     {
@@ -3155,45 +3274,21 @@
       "playerType": ""
     },
     {
-      "name": "TNT接口",
+      "name": "iptv-org CN",
       "type": 0,
-      "url": "https://wget.la/https://raw.githubusercontent.com/TianmuTNT/iptv/main/iptv.txt",
+      "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
       "playerType": ""
     },
     {
-      "name": "主用直播5",
+      "name": "公开IPTV源IPv4(txt)",
       "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/vbskycn/iptv@master/tv/iptv4.txt",
-      "playerType": ""
-    },
-    {
-      "name": "主用直播8",
-      "type": 0,
-      "url": "https://peterhchina.github.io/iptv/IPTV-V4.m3u",
+      "url": "https://live.zbds.top/tv/iptv4.txt",
       "playerType": ""
     },
     {
       "name": "iptv-org 中文",
       "type": 0,
       "url": "https://iptv-org.github.io/iptv/languages/zho.m3u",
-      "playerType": ""
-    },
-    {
-      "name": "FreeTV",
-      "type": 0,
-      "url": "https://freetv.us.ci/live.m3u",
-      "playerType": ""
-    },
-    {
-      "name": "iptv-org台湾",
-      "type": 0,
-      "url": "https://iptv-org.github.io/iptv/countries/tw.m3u",
-      "playerType": ""
-    },
-    {
-      "name": "公开直播源·IPv4（txt）",
-      "type": 0,
-      "url": "https://live.zbds.top/tv/iptv4.txt",
       "playerType": ""
     },
     {
@@ -3223,13 +3318,13 @@
     {
       "name": "亳州农村",
       "type": 0,
-      "url": "http://zbbf2.ahbztv.com/live/418.m3u8?zanhd",
+      "url": "http://zbbf2.ahbztv.com/live/418.m3u8",
       "playerType": ""
     },
     {
       "name": "亳州农村",
       "type": 0,
-      "url": "http://zbbf2.ahbztv.com/live/418.m3u8",
+      "url": "http://zbbf2.ahbztv.com/live/418.m3u8?zanhd",
       "playerType": ""
     },
     {
@@ -3248,6 +3343,30 @@
       "name": "CGTN纪录",
       "type": 0,
       "url": "https://0472.org/hls/cgtnd.m3u8",
+      "playerType": ""
+    },
+    {
+      "name": "🌍国外电视台2026",
+      "type": 0,
+      "url": "https://fastly.jsdelivr.net/gh/fswws/tvbox-source@main/live/oversea_1.txt",
+      "playerType": ""
+    },
+    {
+      "name": "🌍美国频道",
+      "type": 0,
+      "url": "https://fastly.jsdelivr.net/gh/fswws/tvbox-source@main/live/oversea_2.m3u",
+      "playerType": ""
+    },
+    {
+      "name": "🌍日本频道",
+      "type": 0,
+      "url": "https://fastly.jsdelivr.net/gh/fswws/tvbox-source@main/live/oversea_4.m3u",
+      "playerType": ""
+    },
+    {
+      "name": "🌍韩国频道",
+      "type": 0,
+      "url": "https://fastly.jsdelivr.net/gh/fswws/tvbox-source@main/live/oversea_5.m3u",
       "playerType": ""
     },
     {
@@ -3308,30 +3427,6 @@
       "name": "音乐现场",
       "type": 0,
       "url": "https://satellitepull.cnr.cn/live/wx32nmgyygb/playlist.m3u8",
-      "playerType": ""
-    },
-    {
-      "name": "🌍国外电视台2026",
-      "type": 0,
-      "url": "https://fastly.jsdelivr.net/gh/fswws/tvbox-source@main/live/oversea_1.txt",
-      "playerType": ""
-    },
-    {
-      "name": "🌍美国频道",
-      "type": 0,
-      "url": "https://fastly.jsdelivr.net/gh/fswws/tvbox-source@main/live/oversea_2.m3u",
-      "playerType": ""
-    },
-    {
-      "name": "🌍日本频道",
-      "type": 0,
-      "url": "https://fastly.jsdelivr.net/gh/fswws/tvbox-source@main/live/oversea_4.m3u",
-      "playerType": ""
-    },
-    {
-      "name": "🌍韩国频道",
-      "type": 0,
-      "url": "https://fastly.jsdelivr.net/gh/fswws/tvbox-source@main/live/oversea_5.m3u",
       "playerType": ""
     }
   ],
