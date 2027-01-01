@@ -1,16 +1,16 @@
 {
-  "verified_at": "2026-12-31T00:22:38+0000",
+  "verified_at": "2027-01-01T00:04:25+0000",
   "source_config": "dist/tvbox.json",
-  "elapsed_sec": 12.7,
+  "elapsed_sec": 28.5,
   "summary": {
     "sites_total": 109,
-    "sites_kept": 106,
+    "sites_kept": 103,
     "cms": {
       "total": 93,
-      "ok_xml": 13,
-      "ok_list": 51,
-      "ok_full": 26,
-      "dead": 3
+      "ok_xml": 12,
+      "ok_list": 46,
+      "ok_full": 29,
+      "dead": 6
     },
     "jar": {
       "unique": 6,
@@ -22,18 +22,25 @@
   },
   "cms_results": [
     {
+      "key": "zy_lziapi",
+      "name": "速优",
+      "api": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8/?ac=list",
+      "status": "dead",
+      "detail": "S1 JSON 解析失败"
+    },
+    {
+      "key": "酷看资源",
+      "name": "酷看资源",
+      "api": "https://www.8kys.com/api.php/provide/vod/",
+      "status": "dead",
+      "detail": "S1 返回非预期 HTML/XML"
+    },
+    {
       "key": "官源蓝光",
       "name": "💥官源蓝光💥",
       "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod/from/qq/?ac=list",
       "status": "dead",
       "detail": "S1 JSON 解析失败"
-    },
-    {
-      "key": "cdn_dzzyapi_com",
-      "name": "cdn_dzzyapi_com",
-      "api": "https://tyue.cc.cd/?url=https%3A%2F%2Fcdn.dzzyapi.com%2Fapi.php%2Fprovide%2Fvod",
-      "status": "dead",
-      "detail": "S1 返回非预期 HTML/XML"
     },
     {
       "key": "d1_建安采集",
@@ -43,9 +50,30 @@
       "detail": "S1 JSON 解析失败"
     },
     {
-      "key": "77791ef659e8282af587e24e7b0c18a5",
-      "name": "33-墨斗",
-      "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+      "key": "d1_量子",
+      "name": "影视 | 量子[直连]",
+      "api": "https://cj.lziapi.com/api.php/provide/vod/",
+      "status": "dead",
+      "detail": "S1 JSON 解析失败"
+    },
+    {
+      "key": "d1_量子资源",
+      "name": "量子资源(切)",
+      "api": "http://cj.lziapi.com/api.php/provide/vod/",
+      "status": "dead",
+      "detail": "S1 JSON 解析失败"
+    },
+    {
+      "key": "大众-2",
+      "name": "大众",
+      "api": "https://cdn.dzzyapi.com/api.php/provide/vod/?ac=list",
+      "status": "ok_full",
+      "detail": "S1-S3 全通过 items=20"
+    },
+    {
+      "key": "滴滴",
+      "name": "滴滴 | 采集",
+      "api": "https://api.ddapi.cc/api.php/provide/vod/",
       "status": "ok_full",
       "detail": "S1-S3 全通过 items=20"
     },
@@ -57,11 +85,11 @@
       "detail": "S1-S3 全通过 items=20"
     },
     {
-      "key": "黑色影视",
-      "name": "💞黑色影视💞",
-      "api": "https://heiliaozyapi.com/api.php/provide/vod/",
+      "key": "77791ef659e8282af587e24e7b0c18a5",
+      "name": "33-墨斗",
+      "api": "https://www.mdzyapi.com/api.php/provide/vod/",
       "status": "ok_full",
-      "detail": "S1-S3 全通过 items=50"
+      "detail": "S1-S3 全通过 items=20"
     },
     {
       "key": "360-4",
@@ -71,60 +99,11 @@
       "detail": "S1-S3 全通过 items=20"
     },
     {
-      "key": "cj_采集",
-      "name": "🧞旺旺",
-      "api": "https://api.wsyzy.net/api.php/provide/vod",
+      "key": "黑色影视",
+      "name": "💞黑色影视💞",
+      "api": "https://heiliaozyapi.com/api.php/provide/vod/",
       "status": "ok_full",
-      "detail": "S1-S3 全通过 items=20"
-    },
-    {
-      "key": "site_1787076069698",
-      "name": "无水印",
-      "api": "https://api.wsyzy.net/api.php/provide/vod/?ac=list",
-      "status": "ok_full",
-      "detail": "S1-S3 全通过 items=20"
-    },
-    {
-      "key": "zy360",
-      "name": "360资源",
-      "api": "https://360zy.com/api.php/provide/vod/?ac=list",
-      "status": "ok_full",
-      "detail": "S1-S3 全通过 items=20"
-    },
-    {
-      "key": "360资源",
-      "name": "🍀｜360｜采集",
-      "api": "https://360zy.com/api.php/seaxml/vod/",
-      "status": "ok_full",
-      "detail": "S1-S3 全通过 items=20"
-    },
-    {
-      "key": "zy_lziapi",
-      "name": "速优",
-      "api": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8/?ac=list",
-      "status": "ok_full",
-      "detail": "S1-S3 全通过 items=20"
-    },
-    {
-      "key": "360zy",
-      "name": "☀三六🔹秒播",
-      "api": "https://360zy.com/api.php/provide/vod?",
-      "status": "ok_full",
-      "detail": "S1-S3 全通过 items=20"
-    },
-    {
-      "key": "iQIYI采集网",
-      "name": "iQIYI｜采集",
-      "api": "https://www.iqiyizyapi.com/api.php/provide/vod/?ac=list",
-      "status": "ok_full",
-      "detail": "S1-S3 全通过 items=20"
-    },
-    {
-      "key": "acd47931ed9a83e500f70bbb7c5c0c2b",
-      "name": "54-奇艺",
-      "api": "https://iqiyizyapi.com/api.php/provide/vod/",
-      "status": "ok_full",
-      "detail": "S1-S3 全通过 items=20"
+      "detail": "S1-S3 全通过 items=50"
     },
     {
       "key": "155资源站",
@@ -141,23 +120,9 @@
       "detail": "S1-S3 全通过 items=20"
     },
     {
-      "key": "iqiyi",
-      "name": "iqiyi资源",
-      "api": "https://www.iqiyizyapi.com/api.php/provide/vod",
-      "status": "ok_full",
-      "detail": "S1-S3 全通过 items=20"
-    },
-    {
-      "key": "色逼",
-      "name": "[137ms|zy] 🍊色逼",
-      "api": "https://apilsbzy1.com/api.php/provide/vod/at/json",
-      "status": "ok_full",
-      "detail": "S1-S3 全通过 items=10"
-    },
-    {
-      "key": "鸡坤-2",
-      "name": "[137ms|zy] 🍊鸡坤",
-      "api": "https://jkunzyapi.com/api.php/provide/vod/at/json",
+      "key": "maotaizy",
+      "name": "茅台资源",
+      "api": "https://caiji.maotaizy.cc/api.php/provide/vod/?ac=list",
       "status": "ok_full",
       "detail": "S1-S3 全通过 items=20"
     },
@@ -169,6 +134,27 @@
       "detail": "S1-S3 全通过 items=20"
     },
     {
+      "key": "色逼",
+      "name": "[137ms|zy] 🍊色逼",
+      "api": "https://apilsbzy1.com/api.php/provide/vod/at/json",
+      "status": "ok_full",
+      "detail": "S1-S3 全通过 items=10"
+    },
+    {
+      "key": "精品",
+      "name": "[137ms|zy] 🍊精品🪜",
+      "api": "https://www.jingpinx.com//api.php/provide/vod/",
+      "status": "ok_full",
+      "detail": "S1-S3 全通过 items=20"
+    },
+    {
+      "key": "鸡坤-2",
+      "name": "[137ms|zy] 🍊鸡坤",
+      "api": "https://jkunzyapi.com/api.php/provide/vod/at/json",
+      "status": "ok_full",
+      "detail": "S1-S3 全通过 items=20"
+    },
+    {
       "key": "蝙蝠",
       "name": "[137ms|zy] 🍊蝙蝠",
       "api": "http://api.11bat.com/api.php/provide/vod/",
@@ -176,9 +162,79 @@
       "detail": "S1-S3 全通过 items=20"
     },
     {
-      "key": "精品",
-      "name": "[137ms|zy] 🍊精品🪜",
-      "api": "https://www.jingpinx.com//api.php/provide/vod/",
+      "key": "11CK2",
+      "name": "ckzyCK资源",
+      "api": "https://ckzy.me/api.php/provide/vod/",
+      "status": "ok_full",
+      "detail": "S1-S3 全通过 items=20"
+    },
+    {
+      "key": "ikun-3",
+      "name": "iKun资源",
+      "api": "https://ikunzyapi.com/api.php/provide/vod/?ac=list",
+      "status": "ok_full",
+      "detail": "S1-S3 全通过 items=20"
+    },
+    {
+      "key": "155zy.com",
+      "name": "♥155(直连)",
+      "api": "https://155api.com/api.php/provide/vod/?ac=list",
+      "status": "ok_full",
+      "detail": "S1-S3 全通过 items=20"
+    },
+    {
+      "key": "360zy",
+      "name": "☀三六🔹秒播",
+      "api": "https://360zy.com/api.php/provide/vod?",
+      "status": "ok_full",
+      "detail": "S1-S3 全通过 items=20"
+    },
+    {
+      "key": "11辣椒资源",
+      "name": "apilj辣椒资源",
+      "api": "https://apilj.com/api.php/provide/vod/at/json/",
+      "status": "ok_full",
+      "detail": "S1-S3 全通过 items=20"
+    },
+    {
+      "key": "360资源",
+      "name": "🍀｜360｜采集",
+      "api": "https://360zy.com/api.php/seaxml/vod/",
+      "status": "ok_full",
+      "detail": "S1-S3 全通过 items=20"
+    },
+    {
+      "key": "奶香香",
+      "name": "奶香 | 采集",
+      "api": "https://naixxzy.com/api.php/provide/vod/",
+      "status": "ok_full",
+      "detail": "S1-S3 全通过 items=50"
+    },
+    {
+      "key": "iQIYI采集网",
+      "name": "iQIYI｜采集",
+      "api": "https://www.iqiyizyapi.com/api.php/provide/vod/?ac=list",
+      "status": "ok_full",
+      "detail": "S1-S3 全通过 items=20"
+    },
+    {
+      "key": "zy360",
+      "name": "360资源",
+      "api": "https://360zy.com/api.php/provide/vod/?ac=list",
+      "status": "ok_full",
+      "detail": "S1-S3 全通过 items=20"
+    },
+    {
+      "key": "iqiyi",
+      "name": "iqiyi资源",
+      "api": "https://www.iqiyizyapi.com/api.php/provide/vod",
+      "status": "ok_full",
+      "detail": "S1-S3 全通过 items=20"
+    },
+    {
+      "key": "如意采集资源",
+      "name": "如意｜采集",
+      "api": "https://cj.rycjapi.com/api.php/provide/vod/at/json/",
       "status": "ok_full",
       "detail": "S1-S3 全通过 items=20"
     },
@@ -190,34 +246,6 @@
       "detail": "S1-S3 全通过 items=20"
     },
     {
-      "key": "cms_jkunzyapi_com_api_php_provide_vod",
-      "name": "JKUN",
-      "api": "https://jkunzyapi.com/api.php/provide/vod",
-      "status": "ok_full",
-      "detail": "S1-S3 全通过 items=20"
-    },
-    {
-      "key": "maotaizy",
-      "name": "茅台资源",
-      "api": "https://caiji.maotaizy.cc/api.php/provide/vod/?ac=list",
-      "status": "ok_full",
-      "detail": "S1-S3 全通过 items=20"
-    },
-    {
-      "key": "cms_ikunzyapi_com_api_php_provide_vod",
-      "name": "爱坤",
-      "api": "https://ikunzyapi.com/api.php/provide/vod/",
-      "status": "ok_full",
-      "detail": "S1-S3 全通过 items=20"
-    },
-    {
-      "key": "聚合CMS",
-      "name": "👭聚合👭",
-      "api": "http://150.109.94.44:1112/api.php/provide/vod/",
-      "status": "ok_full",
-      "detail": "S1-S3 全通过 items=21"
-    },
-    {
       "key": "pocket_05eb93ecfd5c1f57",
       "name": "金鹰采集",
       "api": "http://jyzyapi.com/provide/vod/from/jinyingm3u8/at/json",
@@ -225,18 +253,18 @@
       "detail": "S1-S3 全通过 items=20"
     },
     {
-      "key": "3a565658ffb7ec926e61756240866e64",
-      "name": "30-无尽",
-      "api": "https://api.wujinapi.com/api.php/provide/vod/",
-      "status": "ok_list",
-      "detail": "S3 播放地址 http 403"
+      "key": "pocket_2ab551edbf366199",
+      "name": "金鹰资源(hls)",
+      "api": "http://jyzyapi.com/provide/vod/from/jinyingm3u8",
+      "status": "ok_full",
+      "detail": "S1-S3 全通过 items=20"
     },
     {
-      "key": "zuid",
-      "name": "最大资源",
-      "api": "https://api.zuidapi.com/api.php/provide/vod/?ac=list",
-      "status": "ok_list",
-      "detail": "S3 播放地址 http 403"
+      "key": "acd47931ed9a83e500f70bbb7c5c0c2b",
+      "name": "54-奇艺",
+      "api": "https://iqiyizyapi.com/api.php/provide/vod/",
+      "status": "ok_full",
+      "detail": "S1-S3 全通过 items=20"
     },
     {
       "key": "虎牙-4",
@@ -246,13 +274,6 @@
       "detail": "S3 播放地址 http 0"
     },
     {
-      "key": "2b95a57602ae920c848d81627e162f9e",
-      "name": "28-无尽",
-      "api": "https://api.wujinapi.me/api.php/provide/vod/",
-      "status": "ok_list",
-      "detail": "S3 播放地址 http 403"
-    },
-    {
       "key": "16952cefcaeeda11b0bae2529a576e12",
       "name": "11-暴风",
       "api": "http://by.bfzyapi.com/api.php/provide/vod/",
@@ -260,23 +281,16 @@
       "detail": "S3 播放地址 http 404"
     },
     {
-      "key": "csp_xml_无尽",
-      "name": "❤无尽资源",
-      "api": "https://api.wujinapi.me/api.php/provide/vod/?ac=list",
+      "key": "电影天堂-4",
+      "name": "🧞无广┃[采集]",
+      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/json/?ac=list",
       "status": "ok_list",
       "detail": "S3 播放地址 http 403"
     },
     {
-      "key": "csp_SNzy",
-      "name": "🐉┃索尼┃高清",
-      "api": "https://suoniapi.com/api.php/provide/vod/?ac=list",
-      "status": "ok_list",
-      "detail": "S3 播放地址 http 403"
-    },
-    {
-      "key": "OK",
-      "name": "[137ms|zy] 🍏OK",
-      "api": "https://api.okzyw.net/api.php/provide/vod",
+      "key": "wujincc",
+      "name": "无尽CC",
+      "api": "https://api.wujinapi.cc/api.php/provide/vod",
       "status": "ok_list",
       "detail": "S3 播放地址 http 403"
     },
@@ -288,11 +302,11 @@
       "detail": "S3 播放地址 http 403"
     },
     {
-      "key": "电影天堂-4",
-      "name": "🧞无广┃[采集]",
-      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/json/?ac=list",
+      "key": "天涯",
+      "name": "天涯",
+      "api": "https://ty.tyyszy5.com/api.php/provide/vod/?ac=list",
       "status": "ok_list",
-      "detail": "S3 播放地址 http 403"
+      "detail": "S3 播放地址 http 0"
     },
     {
       "key": "19",
@@ -302,18 +316,18 @@
       "detail": "S1 通过 items=30，S2 详情未取到"
     },
     {
-      "key": "heimuer",
-      "name": "虎牙",
-      "api": "https://www.huyaapi.com/api.php/provide/vod/?ac=list",
-      "status": "ok_list",
-      "detail": "S3 播放地址 http 0"
-    },
-    {
       "key": "huosuapi",
       "name": "💞火速资源💞",
       "api": "https://api.huosuapi.cc/api.php/provide/vod/",
       "status": "ok_list",
       "detail": "S3 播放地址 http 404"
+    },
+    {
+      "key": "heimuer",
+      "name": "虎牙",
+      "api": "https://www.huyaapi.com/api.php/provide/vod/?ac=list",
+      "status": "ok_list",
+      "detail": "S3 播放地址 http 0"
     },
     {
       "key": "ckzy",
@@ -323,16 +337,23 @@
       "detail": "S3 播放地址 http 0"
     },
     {
+      "key": "api_43",
+      "name": "TV-金鹰资源",
+      "api": "https://jyzyapi.com/api.php/provide/vod",
+      "status": "ok_list",
+      "detail": "S3 播放地址响应但内容非媒体头"
+    },
+    {
+      "key": "jinying",
+      "name": "🍀金鹰点播",
+      "api": "https://jinyingzy.com/api.php/provide/vod",
+      "status": "ok_list",
+      "detail": "S3 播放地址响应但内容非媒体头"
+    },
+    {
       "key": "a极速资源",
       "name": "🎀极速┃采集",
       "api": "https://jszyapi.com/api.php/provide/vod/",
-      "status": "ok_list",
-      "detail": "S3 播放地址 http 0"
-    },
-    {
-      "key": "天涯",
-      "name": "天涯",
-      "api": "https://ty.tyyszy5.com/api.php/provide/vod/?ac=list",
       "status": "ok_list",
       "detail": "S3 播放地址 http 0"
     },
@@ -344,16 +365,16 @@
       "detail": "S3 播放地址响应但内容非媒体头"
     },
     {
-      "key": "api_43",
-      "name": "TV-金鹰资源",
-      "api": "https://jyzyapi.com/api.php/provide/vod",
-      "status": "ok_list",
-      "detail": "S3 播放地址响应但内容非媒体头"
-    },
-    {
       "key": "csp_xml_光速",
       "name": "❤光速资源",
       "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/",
+      "status": "ok_list",
+      "detail": "S3 播放地址 http 0"
+    },
+    {
+      "key": "xml_火狐",
+      "name": "🔥️火狐┃秒播",
+      "api": "https://hhzyapi.com/api.php/provide/vod/?ac=list",
       "status": "ok_list",
       "detail": "S3 播放地址 http 0"
     },
@@ -372,18 +393,25 @@
       "detail": "S3 播放地址 http 0"
     },
     {
-      "key": "cms_jyzyapi_com_provide_vod_from_jinyingyun_at_json",
-      "name": "🎬金鹰点播",
-      "api": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
-      "status": "ok_list",
-      "detail": "S3 播放地址响应但内容非媒体头"
-    },
-    {
-      "key": "kczy",
-      "name": "快车资源",
-      "api": "https://caiji.kuaichezy.org/api.php/provide/vod",
+      "key": "ffzy-2",
+      "name": "非凡影视",
+      "api": "http://ffzy5.tv/api.php/provide/vod/?ac=list",
       "status": "ok_list",
       "detail": "S3 播放地址 http 403"
+    },
+    {
+      "key": "huya",
+      "name": "🍀虎牙资源",
+      "api": "https://www.huyaapi.com/api.php/provide/vod",
+      "status": "ok_list",
+      "detail": "S3 播放地址 http 0"
+    },
+    {
+      "key": "hongniu",
+      "name": "🐂 红牛",
+      "api": "https://www.hongniuzy3.com/api.php/provide/vod",
+      "status": "ok_list",
+      "detail": "S3 播放地址响应但内容非媒体头"
     },
     {
       "key": "5",
@@ -400,18 +428,11 @@
       "detail": "S3 播放地址响应但内容非媒体头"
     },
     {
-      "key": "yzzyCMS",
-      "name": "👭优质资源👭",
-      "api": "https://api.yyzy-tv.vip/inc/api_mac10_all.php",
+      "key": "kczy",
+      "name": "快车资源",
+      "api": "https://caiji.kuaichezy.org/api.php/provide/vod",
       "status": "ok_list",
-      "detail": "S3 播放地址响应但内容非媒体头"
-    },
-    {
-      "key": "zy_FOX资源",
-      "name": "💕┃虎牙资源",
-      "api": "https://www.huyaapi.com/api.php/provide/vod/at/json",
-      "status": "ok_list",
-      "detail": "S3 播放地址 http 0"
+      "detail": "S3 播放地址 http 403"
     },
     {
       "key": "site_1787075954622",
@@ -421,13 +442,6 @@
       "detail": "S3 播放地址 http 0"
     },
     {
-      "key": "ffzy-2",
-      "name": "非凡影视",
-      "api": "http://ffzy5.tv/api.php/provide/vod/?ac=list",
-      "status": "ok_list",
-      "detail": "S3 播放地址 http 403"
-    },
-    {
       "key": "金鹰资源裸域tv",
       "name": "金鹰资源·裸域tv",
       "api": "https://jinyingzy.tv/api.php/provide/vod",
@@ -435,9 +449,16 @@
       "detail": "S3 播放地址响应但内容非媒体头"
     },
     {
-      "key": "cms_api_guangsuapi_com_api_php_provide_vod",
-      "name": "光速",
-      "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+      "key": "s_139e356f82",
+      "name": "🐯虎牙(12万)·162ms",
+      "api": "https://www.huyaapi.com/api.php/provide/vod/at/json/",
+      "status": "ok_list",
+      "detail": "S3 播放地址 http 0"
+    },
+    {
+      "key": "虎牙cc",
+      "name": "虎牙·cc",
+      "api": "https://huyazy.cc/api.php/provide/vod",
       "status": "ok_list",
       "detail": "S3 播放地址 http 0"
     },
@@ -449,18 +470,18 @@
       "detail": "S3 播放地址响应但内容非媒体头"
     },
     {
-      "key": "tim_jszy",
-      "name": "⚡ 极速秒播 [432ms]",
-      "api": "https://jszyapi.com/api.php/provide/vod/from/jsm3u8/",
-      "status": "ok_list",
-      "detail": "S3 播放地址 http 0"
-    },
-    {
       "key": "d1_新浪资源",
       "name": "新浪资源(切)",
       "api": "http://api.xinlangapi.com/xinlangapi.php/provide/vod/",
       "status": "ok_list",
       "detail": "S3 播放地址 http 0"
+    },
+    {
+      "key": "seed_snzy",
+      "name": "索尼资源",
+      "api": "https://suoniapi.com/api.php/provide/vod/",
+      "status": "ok_list",
+      "detail": "S3 播放地址 http 403"
     },
     {
       "key": "pocket_6124d4709cbefc30",
@@ -470,18 +491,18 @@
       "detail": "S3 播放地址响应但内容非媒体头"
     },
     {
-      "key": "pocket_af8e085c7f2740c4",
-      "name": "红牛",
-      "api": "https://hongniuzy2.com/api.php/provide/vod",
-      "status": "ok_list",
-      "detail": "S3 播放地址响应但内容非媒体头"
-    },
-    {
-      "key": "d1_极速资源",
-      "name": "影视 | 极速[直连]",
-      "api": "https://jszyapi.com/api.php/provide/vod/?ac=list",
+      "key": "jszy",
+      "name": "🅱️极速资源",
+      "api": "https://jszyapi.com/api.php/provide/vod/from/jsm3u8",
       "status": "ok_list",
       "detail": "S3 播放地址 http 0"
+    },
+    {
+      "key": "迷你",
+      "name": "💝分享迷你",
+      "api": "http://qp.69mini.com/api.php/provide/vod/",
+      "status": "ok_list",
+      "detail": "S1 通过 items=20，S2 详情未取到"
     },
     {
       "key": "d1_天涯采集",
@@ -491,30 +512,30 @@
       "detail": "S3 播放地址 http 0"
     },
     {
+      "key": "d1_极速资源",
+      "name": "影视 | 极速[直连]",
+      "api": "https://jszyapi.com/api.php/provide/vod/?ac=list",
+      "status": "ok_list",
+      "detail": "S3 播放地址 http 0"
+    },
+    {
+      "key": "yzzyCMS",
+      "name": "👭优质资源👭",
+      "api": "https://api.yyzy-tv.vip/inc/api_mac10_all.php",
+      "status": "ok_list",
+      "detail": "S3 播放地址 http 403"
+    },
+    {
+      "key": "聚合CMS",
+      "name": "👭聚合👭",
+      "api": "http://150.109.94.44:1112/api.php/provide/vod/",
+      "status": "ok_list",
+      "detail": "S3 播放地址 http 403"
+    },
+    {
       "key": "d1_率率",
       "name": "影视 | 率率[直连]",
       "api": "https://suoniapi.com/api.php/provide/vod/?ac=list",
-      "status": "ok_list",
-      "detail": "S3 播放地址 http 403"
-    },
-    {
-      "key": "tim_bdzy",
-      "name": "⚡ 百度秒播 [455ms]",
-      "api": "http://api.apibdzy.com/api.php/provide/vod/",
-      "status": "ok_list",
-      "detail": "S3 播放地址 http 403"
-    },
-    {
-      "key": "api_ukuapi88_com",
-      "name": "🎬U酷影视",
-      "api": "https://api.ukuapi88.com/api.php/provide/vod",
-      "status": "ok_list",
-      "detail": "S3 播放地址 http 403"
-    },
-    {
-      "key": "d1_闪电资源",
-      "name": "闪电资源(切)",
-      "api": "http://sdzyapi.com/api.php/provide/vod/",
       "status": "ok_list",
       "detail": "S3 播放地址 http 403"
     },
@@ -524,6 +545,13 @@
       "api": "https://api.guangsuapi.com/api.php/provide/vod/",
       "status": "ok_list",
       "detail": "S3 播放地址 http 0"
+    },
+    {
+      "key": "d1_闪电资源",
+      "name": "闪电资源(切)",
+      "api": "http://sdzyapi.com/api.php/provide/vod/",
+      "status": "ok_list",
+      "detail": "S3 播放地址 http 403"
     },
     {
       "key": "d1_红牛资源",
@@ -540,20 +568,6 @@
       "detail": "S3 播放地址 http 403"
     },
     {
-      "key": "d1_暴風",
-      "name": "影视 | 暴風[直连]",
-      "api": "https://bfzyapi.com/api.php/provide/vod/?ac=list",
-      "status": "ok_list",
-      "detail": "S3 播放地址 http 404"
-    },
-    {
-      "key": "d1_量子",
-      "name": "影视 | 量子[直连]",
-      "api": "https://cj.lziapi.com/api.php/provide/vod/",
-      "status": "ok_list",
-      "detail": "S3 播放地址响应但内容非媒体头"
-    },
-    {
       "key": "d1_电影天堂",
       "name": "影视 | 电影天堂",
       "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
@@ -561,18 +575,11 @@
       "detail": "S3 播放地址 http 403"
     },
     {
-      "key": "d1_量子资源",
-      "name": "量子资源(切)",
-      "api": "http://cj.lziapi.com/api.php/provide/vod/",
+      "key": "d1_暴風",
+      "name": "影视 | 暴風[直连]",
+      "api": "https://bfzyapi.com/api.php/provide/vod/?ac=list",
       "status": "ok_list",
-      "detail": "S3 播放地址响应但内容非媒体头"
-    },
-    {
-      "key": "d1_非凡",
-      "name": "影视 | 非凡[直连]",
-      "api": "http://ffzy.tv/api.php/provide/vod/",
-      "status": "ok_list",
-      "detail": "S3 播放地址 http 403"
+      "detail": "S3 播放地址 http 404"
     },
     {
       "key": "d5_feifan",
@@ -582,9 +589,9 @@
       "detail": "S3 播放地址 http 403"
     },
     {
-      "key": "暴风影视",
-      "name": "[590ms|5] 暴风影视",
-      "api": "http://by.bfzyapi.com/api.php/provide/vod/at/xml",
+      "key": "U酷影视",
+      "name": "[590ms|5] U酷影视",
+      "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/xml",
       "status": "ok_xml",
       "detail": "S1 XML 列表有效"
     },
@@ -596,16 +603,9 @@
       "detail": "S1 XML 列表有效"
     },
     {
-      "key": "U酷影视",
-      "name": "[590ms|5] U酷影视",
-      "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/xml",
-      "status": "ok_xml",
-      "detail": "S1 XML 列表有效"
-    },
-    {
-      "key": "闪电资源-2",
-      "name": "[322ms|我的] 闪电资源",
-      "api": "https://shandianzy.com/api.php/provide/vod/at/xml",
+      "key": "暴风影视",
+      "name": "[590ms|5] 暴风影视",
+      "api": "http://by.bfzyapi.com/api.php/provide/vod/at/xml",
       "status": "ok_xml",
       "detail": "S1 XML 列表有效"
     },
@@ -617,16 +617,16 @@
       "detail": "S1 XML 列表有效"
     },
     {
-      "key": "site_1788420456236",
-      "name": "爱奇艺",
-      "api": "https://iqiyizyapi.com/api.php/provide/vod/at/xml/",
+      "key": "OK资源-2",
+      "name": "[322ms|我的] OK资源",
+      "api": "http://api.okzyw.net/api.php/provide/vod/from/okm3u8/at/xml",
       "status": "ok_xml",
       "detail": "S1 XML 列表有效"
     },
     {
-      "key": "OK资源-2",
-      "name": "[322ms|我的] OK资源",
-      "api": "http://api.okzyw.net/api.php/provide/vod/from/okm3u8/at/xml",
+      "key": "site_1788420456236",
+      "name": "爱奇艺",
+      "api": "https://iqiyizyapi.com/api.php/provide/vod/at/xml/",
       "status": "ok_xml",
       "detail": "S1 XML 列表有效"
     },
@@ -675,13 +675,13 @@
   ],
   "jar_dead": [
     {
-      "url": "https://gcore.jsdelivr.net/gh/jinenge/tvbox@main/lib/jinenge.jar;md5;1d7a5147033044a81f91d5f4a510f9ed",
+      "url": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/exports/deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059",
       "status": "dead",
       "level": "J1",
       "err": "http 404 magic=b''"
     },
     {
-      "url": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/exports/deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059",
+      "url": "https://gcore.jsdelivr.net/gh/jinenge/tvbox@main/lib/jinenge.jar;md5;1d7a5147033044a81f91d5f4a510f9ed",
       "status": "dead",
       "level": "J1",
       "err": "http 404 magic=b''"
@@ -696,17 +696,17 @@
       "entries": 1
     },
     {
-      "url": "https://raw.githubusercontent.com/liu673cn/box/main/libs/jar/app.jar",
-      "status": "ok",
-      "level": "J2",
-      "size": 368262,
-      "entries": 2
-    },
-    {
       "url": "https://raw.githubusercontent.com/liu673cn/box/main/libs/jar/Token.jar",
       "status": "ok",
       "level": "J2",
       "size": 821266,
+      "entries": 2
+    },
+    {
+      "url": "https://raw.githubusercontent.com/liu673cn/box/main/libs/jar/app.jar",
+      "status": "ok",
+      "level": "J2",
+      "size": 368262,
       "entries": 2
     },
     {
